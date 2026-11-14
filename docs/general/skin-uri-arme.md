@@ -156,7 +156,7 @@ outline: false
 <header class="skw-hero">
 <p class="skw-kicker">Sisteme generale</p>
 <h1>Skin-uri arme</h1>
-<p class="skw-lede">Un skin schimba aspectul armei tale. Strangi materiale din butoaiele de la plantatia de mac, deblochezi skin-ul pe arma pe care o vrei, faci folia la atelier si o lipesti pe arma cu un cutter.</p>
+<p class="skw-lede">Un skin schimba aspectul armei tale. Strangi materiale din butoaiele de la plantatia de mac, deblochezi skin-ul o singura data pe arma pe care o vrei, apoi il pui si il scoti la atelier de cate ori vrei, cu un cutter.</p>
 <svg class="skw-gun" viewBox="0 0 640 200" role="img" aria-label="O arma pe care se aplica pe rand trei folii de skin">
 <defs>
 <pattern id="skw-p1" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="26" height="26" fill="#ec4899"/><rect width="9" height="26" fill="#fbcfe8"/><rect x="13" width="4" height="26" fill="#9d174d"/></pattern>
@@ -187,9 +187,8 @@ outline: false
 <h2 class="skw-h2" id="pe-scurt">Pe scurt</h2>
 <ol class="skw-steps">
 <li><span class="t">Strangi materiale</span><span>Cauti in butoaiele de la plantatia de mac: vinil, pigmenti, fulgi si foite.</span></li>
-<li><span class="t">Deblochezi skin-ul</span><span>O singura data, pentru fiecare skin pe fiecare arma.</span></li>
-<li><span class="t">Faci folia</span><span>La atelier, din <b>Creeaza skin</b>. Primesti o <b>Folie skin</b> pentru arma aleasa.</span></li>
-<li><span class="t">Lipesti folia</span><span>Tot la atelier, din <b>Aplica skin</b>, cu un cutter si un minigame.</span></li>
+<li><span class="t">Deblochezi skin-ul</span><span>La atelier, din <b>Deblocheaza skin</b>, cu bani murdari si materiale. O singura data, pentru fiecare skin pe fiecare arma.</span></li>
+<li><span class="t">Il pui pe arma</span><span>Tot la atelier, din <b>Aplica skin</b>, cu un cutter si un minigame. Il pui si il scoti de cate ori vrei, fara materiale.</span></li>
 </ol>
 <h2 class="skw-h2" id="atelier">Atelierul</h2>
 <div class="skw-two">
@@ -197,15 +196,17 @@ outline: false
 <h3 class="skw-h3">Atelier skin-uri</h3>
 <p>E in <b>Sandy Shores</b>. Pe harta il gasesti dupa iconita mov <b>Crafting Skin-uri</b>. Apropie-te de banc si apasa <kbd>E</kbd>.</p>
 <ul class="skw-menu">
-<li><span class="t">Creeaza skin</span><span>Deblochezi skin-uri si faci folii.</span></li>
-<li><span class="t">Aplica skin</span><span>Pui o folie pe arma ei.</span></li>
-<li><span class="t">Scoate skin</span><span>Scoti skin-ul de pe arma. Skin-ul se distruge.</span></li>
+<li><span class="t">Deblocheaza skin</span><span>Deblochezi un skin pe o arma.</span></li>
+<li><span class="t">Aplica skin</span><span>Pui pe arma un skin deblocat.</span></li>
+<li><span class="t">Scoate skin</span><span>Scoti skin-ul de pe arma. Ramane deblocat.</span></li>
+<li><span class="t">Invata skin</span><span>Deblochezi skin-ul de pe o folie. Folia se consuma.</span></li>
+<li><span class="t">Uita skin</span><span>Renunti la un skin deblocat si primesti folia lui, pe care o poti vinde.</span></li>
 <li><span class="t">Catalog skin-uri</span><span>Deschide <a href="./skin-uri-arme-catalog">catalogul</a> cu toate skin-urile pe arme.</span></li>
 </ul>
 </div>
 <div class="skw-card">
 <h3 class="skw-h3">Atelier skin-uri Politie</h3>
-<p>La sectia de politie din Vespucci e un banc doar pentru politisti. Acolo aplici si scoti <b>doar skin-urile Politie</b>. Nu poti face folii si nu poti debloca skin-uri acolo.</p>
+<p>La sectia de politie din Vespucci e un banc doar pentru politisti. Acolo aplici si scoti <b>doar skin-urile Politie</b>. Nu poti debloca, invata sau uita skin-uri acolo.</p>
 <ul class="skw-list" style="margin-top:0.8rem">
 <li>Skin-urile Politie le poti pune si la atelierul din Sandy Shores.</li>
 <li>Nu poti lucra la banc din masina.</li>
@@ -263,38 +264,37 @@ outline: false
 <li><b>Ton rece</b>Fulgi metalici, foita de argint</li>
 <li><b>Holografic</b>Fulgi holografici, foita de argint</li>
 </ul>
-<p style="margin-top:1rem;color:#d4d4d8">Cu cat arma e mai buna, cu atat folia cere mai multe materiale:</p>
+<p style="margin-top:1rem;color:#d4d4d8">Cu cat arma e mai buna, cu atat deblocarea cere mai multe materiale:</p>
 <div class="skw-scale"><span>Corp la corp</span><em>&lt;</em><span>Pistoale</span><em>&lt;</em><span>SMG-uri si shotgun-uri</span><em>&lt;</em><span>Pusti</span></div>
-<p style="margin-top:0.9rem;color:#d4d4d8">Folia o faci pentru <b>o anumita arma</b> si primesti o <b>Folie skin</b> cu numele ei, de exemplu <b>Skin Camuflaj - SMG Mk2</b>. O pui pe arma cand vrei, nu trebuie aplicata imediat.</p>
+<p style="margin-top:0.9rem;color:#d4d4d8">Materialele le dai o singura data, la deblocare. Dupa aceea skin-ul nu mai cere materiale.</p>
 </div>
 <h2 class="skw-h2" id="niveluri">Niveluri si deblocare</h2>
-<p class="skw-intro">Inainte sa faci sau sa pui un skin, il deblochezi <b>pe arma respectiva</b>. Deblocarea pe Assault Rifle nu merge si pe Micro SMG. La <b>Creeaza skin</b>, skin-urile blocate au lacat: tii apasat <kbd>E</kbd> ca sa platesti deblocarea.</p>
+<p class="skw-intro">Inainte sa pui un skin, il deblochezi <b>pe arma respectiva</b>. Deblocarea pe Assault Rifle nu merge si pe Micro SMG. La <b>Deblocheaza skin</b>, skin-urile blocate au lacat, pret si materiale: tii apasat <kbd>E</kbd> ca sa platesti deblocarea.</p>
 <div class="skw-tiers">
 <div class="skw-tier" style="--c:#9ca3af"><span class="name">Comun</span><span class="how">Deblocare cu bani murdari</span><span class="mat">Vinil + pigmenti</span></div>
 <div class="skw-tier" style="--c:#3b82f6"><span class="name">Deosebit</span><span class="how">Deblocare cu bani murdari</span><span class="mat">Vinil + pigmenti</span></div>
 <div class="skw-tier" style="--c:#a855f7"><span class="name">Rar</span><span class="how">Deblocare cu bani murdari</span><span class="mat">Vinil + pigmenti + fulgi</span></div>
 <div class="skw-tier" style="--c:#ec4899"><span class="name">Contrabanda</span><span class="how">Deblocare cu bani murdari</span><span class="mat">Vinil + pigmenti + fulgi</span></div>
 <div class="skw-tier" style="--c:#f97316"><span class="name">Legendar</span><span class="how">Deblocare cu bani murdari</span><span class="mat">Vinil + pigmenti + foite</span></div>
-<div class="skw-tier" style="--c:#facc15"><span class="name">Premium</span><span class="how">Deblocare cu EG Coins</span><span class="mat">Vinil + pigmenti + foite, sau folia gata, tot cu EG Coins</span></div>
-<div class="skw-tier" style="--c:#14b8a6"><span class="name">Eveniment Special</span><span class="how">Nu se cumpara: o primesti din evenimente, pe o anumita arma</span><span class="mat">Dupa aceea faci folia la atelier, din vinil + pigmenti</span></div>
-<div class="skw-tier" style="--c:#ff2a2a"><span class="name">Sindicat</span><span class="how">Doar pentru membrii factiunii Sindicat</span><span class="mat">Nu se deblocheaza si nu se face la atelier: folia o primesti de la staff</span></div>
-<div class="skw-tier" style="--c:#38bdf8"><span class="name">Politie</span><span class="how">Doar pentru politisti</span><span class="mat">Nu se deblocheaza si nu se face la atelier: folia o primesti de la staff</span></div>
+<div class="skw-tier" style="--c:#facc15"><span class="name">Premium</span><span class="how">Deblocare cu EG Coins</span><span class="mat">Fara materiale</span></div>
+<div class="skw-tier" style="--c:#14b8a6"><span class="name">Eveniment Special</span><span class="how">Nu se cumpara: o primesti din evenimente, pe o anumita arma</span><span class="mat">Sau il inveti dintr-o folie</span></div>
+<div class="skw-tier" style="--c:#ff2a2a"><span class="name">Sindicat</span><span class="how">Doar pentru membrii factiunii Sindicat</span><span class="mat">Il ai deblocat cat timp esti in factiune</span></div>
+<div class="skw-tier" style="--c:#38bdf8"><span class="name">Politie</span><span class="how">Doar pentru politisti</span><span class="mat">Folia o primesti de la staff si o inveti la atelier. Nu se poate uita</span></div>
 </div>
 <ul class="skw-list" style="margin-top:1rem">
 <li>Cu cat skin-ul e mai rar, cu atat cere mai multe materiale si deblocarea costa mai mult. Pretul creste si cu arma.</li>
-<li>Bani murdari platesti din inventar.</li>
-<li>Deblocarea iti da dreptul sa faci si sa pui skin-ul pe arma aceea. <b>Nu primesti si folia</b>: o faci separat, din materiale.</li>
-<li>La skin-urile Premium deblocate poti alege <b>folia gata</b>, platita cu EG Coins, in loc sa o faci din materiale.</li>
+<li>Banii murdari si materialele le dai din inventar.</li>
+<li>Dupa deblocare pui skin-ul pe arma de cate ori vrei. Materialele nu se mai cer.</li>
 </ul>
-<p class="skw-note">La <b>Character Kill</b> pastrezi doar deblocarile platite cu EG Coins. Pe cele platite cu bani murdari si pe cele din evenimente le pierzi.</p>
+<p class="skw-note">La <b>Character Kill</b> pastrezi doar deblocarile platite cu EG Coins. Pe cele platite cu bani murdari, pe cele din evenimente si pe cele invatate din folii le pierzi.</p>
 <h2 class="skw-h2" id="aplicare">Aplicare si scoatere</h2>
 <div class="skw-two">
 <div class="skw-card">
 <h3 class="skw-h3">Aplica skin</h3>
 <ul class="skw-list">
-<li>La atelier alegi <b>Aplica skin</b>, arma, apoi folia facuta pentru ea.</li>
+<li>La atelier alegi <b>Aplica skin</b>, arma, apoi unul din skin-urile deblocate pe ea.</li>
 <li>Ai nevoie de skin-ul deblocat pe acea arma si de un <b>cutter</b> (il cumperi de la magazinul Home Depot).</li>
-<li>Treci printr-un minigame. La final folia si cutter-ul se consuma, iar skin-ul ramane pe arma.</li>
+<li>Treci printr-un minigame. La final cutter-ul se consuma, iar skin-ul ramane pe arma.</li>
 <li>O arma poate avea un singur skin.</li>
 </ul>
 </div>
@@ -302,7 +302,7 @@ outline: false
 <h3 class="skw-h3">Scoate skin</h3>
 <ul class="skw-list">
 <li>La atelier alegi <b>Scoate skin</b> si arma.</li>
-<li>Esti intrebat daca esti sigur: <b>skin-ul scos se distruge</b>, nu il primesti inapoi.</li>
+<li>Skin-ul ramane deblocat: il poti pune din nou oricand.</li>
 <li>Ai nevoie tot de un <b>cutter</b> si treci prin acelasi minigame. Cutter-ul se consuma.</li>
 </ul>
 </div>
@@ -310,10 +310,11 @@ outline: false
 <h2 class="skw-h2" id="bune-de-stiut">Bune de stiut</h2>
 <div class="skw-card">
 <ul class="skw-list">
-<li>Foliile se pot <b>da sau vinde</b> ca orice obiect. Cine o primeste o poate aplica doar daca are si el skin-ul deblocat pe acea arma.</li>
-<li>Un skin pus pe arma ramane pe ea si se vede si daca arma ajunge la alt jucator.</li>
+<li>La <b>Uita skin</b> renunti la un skin deblocat si primesti folia lui. In inventar folia arata arma cu skin-ul si are eticheta <b>SKIN</b>.</li>
+<li>Folia o poti <b>da sau vinde</b>, de exemplu la piata neagra. Cine o primeste o invata la atelier, la <b>Invata skin</b>, si are skin-ul deblocat pe acea arma.</li>
+<li>Un skin se vede pe arma doar la cine il are deblocat. Daca arma ajunge la alt jucator, el o vede fara skin pana deblocheaza skin-ul.</li>
 <li>Cand treci cu mouse-ul peste arma in inventar, vezi ce skin are.</li>
-<li>Skin-urile Sindicat si Politie le pot pune doar membrii lor. Oricine le poate scoate, dar se distrug.</li>
+<li>Skin-urile Sindicat le pun doar membrii Sindicat, iar pe cele Politie doar politistii. Oricine le poate scoate.</li>
 </ul>
 </div>
 <div class="skw-cta">
