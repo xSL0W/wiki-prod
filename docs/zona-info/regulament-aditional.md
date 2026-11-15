@@ -99,23 +99,7 @@ import RuleBook from '../.vitepress/components/RuleBook.vue'
 
 # Sistem Cooldown Facțiuni/Joburi
 
-#### 3.1 REGULI GENERALE
-- La părăsirea unei facțiuni (fie ea mafie sau factiune pasnica), se aplică un **cooldown** înainte de a putea fi angajat într-un alt loc.
-- Durata cooldown-ului depinde de **timpul petrecut** în grupul anterior.
-
-#### 3.2 DURATE COOLDOWN
-
-| Timp petrecut în grupul anterior | Cooldown aplicat |
-|----------------------------------|------------------|
-| **≥ 14 zile** | **5 zile** cooldown |
-| **< 14 zile** | **14 zile** cooldown |
-| Prima angajare (fără istoric) | **Fără cooldown** |
-
-:::info EXPLICAȚIE
-Cu cât stai mai mult timp într-un grup, cu atât cooldown-ul este mai scurt. Dacă ai stat cel puțin 14 zile, vei avea un cooldown de doar 5 zile. Dacă ai stat mai puțin de 14 zile, cooldown-ul va fi de 14 zile.
-:::
-
-#### 3.3 PRECIZĂRI
+#### 3.1 PRECIZĂRI
 - Cooldown-ul începe din momentul în care părăsești grupul.
 - Pe durata cooldown-ului **nu poți fi angajat** în niciun alt loc.
 - Timpul rămas din cooldown este vizibil atât pentru jucător, cât și pentru liderul care încearcă să te angajeze.
