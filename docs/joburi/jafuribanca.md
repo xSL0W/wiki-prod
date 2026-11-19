@@ -245,13 +245,14 @@ outline: false
 <li class="bvd-fact"><span>Ore jucate</span><strong>500h fiecare</strong></li>
 <li class="bvd-fact"><span>Echipa</span><strong>15 - 20</strong></li>
 <li class="bvd-fact"><span>Politie de serviciu</span><strong>minim 10</strong></li>
-<li class="bvd-fact"><span>Banca</span><strong>Fleeca Legion Square</strong></li>
+<li class="bvd-fact"><span>Banca</span><strong>La intamplare</strong></li>
 </ul>
 </section>
 
 <h2>Inainte sa pornesti</h2>
 <ul class="bvd-rules">
-<li class="bvd-rule"><b>De la Lester.</b><p>Locul lui il afli in joc. Din lista lui alegi <b>Jaf de banca</b>, apoi banca. Acolo ai <b>Informatii</b>, <b>Obiecte necesare</b> si <b>Meniu echipa</b>.</p></li>
+<li class="bvd-rule"><b>De la Lester.</b><p>Locul lui il afli in joc. Din lista lui alegi <b>Jaf de banca</b>. Acolo ai <b>Informatii</b>, <b>Obiecte necesare</b> si <b>Meniu echipa</b>.</p></li>
+<li class="bvd-rule"><b>Banca nu o alegi tu.</b><p>Cand liderul porneste jaful, serverul alege la intamplare una dintre cele trei banci: <b>Fleeca Paleto</b>, <b>Banca Sandy</b> sau <b>Banca Highway</b>. Afli locatia din notificare si din HUD.</p></li>
 <li class="bvd-rule"><b>Liderul porneste.</b><p>Doar liderul echipei porneste si opreste jaful. Fiecare membru trebuie sa fie online si sa aiba minim 500 de ore jucate.</p></li>
 <li class="bvd-rule"><b>Doar seara.</b><p>Jaful merge doar intr-un interval orar fix, seara. Daca incerci in afara lui, notificarea iti spune orele.</p></li>
 <li class="bvd-rule"><b>Unul singur pe server.</b><p>Merge un singur jaf de banca odata. Dupa fiecare jaf urmeaza o pauza pentru toate bancile. Cat timp ruleaza, nu porneste nici jaful la bijuterii.</p></li>
