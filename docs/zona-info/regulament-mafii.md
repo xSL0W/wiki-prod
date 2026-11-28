@@ -35,6 +35,7 @@ import RuleBook from '../.vitepress/components/RuleBook.vue'
   - **Familie IC** — minim **150 de ore**
   - **Mafie Neoficială** — minim **250 de ore**
   - **Mafie Oficială** — minim **500 de ore**
+  - **Rebeli** — minim **150 de ore**
 
 ### 1.3 MAFIE NEOFICIALĂ
 - Trecerea de la Familie IC la Mafie Neoficială se face doar la decizia **Membrilor Sindicat**, pe baza recomandărilor mafiilor neoficiale existente și prin îndeplinirea unor **taskuri speciale**.
