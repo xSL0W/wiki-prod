@@ -235,3 +235,39 @@ Suportarea unei părți din răscumpărare / Sancțiuni interne pentru absențe 
 :::danger SANCTIUNE
 Confiscarea sau vânzarea forțată a afacerii / Interdicție de a solicita o nouă sponsorizare pe o perioadă stabilită de Sindicat
 :::
+
+# 7. Rebelii
+
+### 7.1 RAID-URI
+- Rebelii pot jefui **doar prin Raid-uri**, pe care le pornesc din **Tableta Rebelilor** (asemănătoare cu Tableta Sentinel).
+- Rebelii prinși jefuind în afara unui Raid primesc **CK** din prima.
+
+:::danger SANCTIUNE
+CK
+:::
+
+### 7.2 DESFĂȘURAREA RAID-ULUI
+- Un Raid durează **30 de minute**.
+- La Raid, rebelii sunt **obligați** să poarte hainele specifice grupării lor.
+- Dacă rebelii rămân în Los Santos sau pe Cayo Perico peste cele 30 de minute, **toți membrii Sentinel** îi văd pe hartă.
+- Cât ține Raid-ul, oricine poate fura direct pe teritoriul respectiv, cu **G - Fură**.
+
+### 7.3 REGULI DE TRAGERE
+- Rebelii pot trage doar în persoanele care:
+  - poartă haine specifice mafiilor (vestă militară, bandană etc.)
+  - au arma în mână
+  - se opun jafului
+- Față de aceste persoane sunt **permise**:
+  - **Rob & Kill** - jefuirea și omorârea lor
+  - **Drop & Kill** - eliminarea lor fără avertisment
+  - **Kill & Rob** - omorârea și apoi jefuirea lor
+
+### 7.4 BAZA REBELILOR
+- Rebelii <span style="color: red;">NU</span> pot fi atacați la ei acasă fără un roleplay aprobat de **Sindicat**.
+
+### 7.5 ZONELE RĂU FAMATE
+- Rebelii pot livra, crafta, planta etc. pe orice zonă rău famată, până la ora de jefuit din regulament.
+- Rebelii primesc o notificare când cineva intră pe zonele **NML**.
+
+### 7.6 RĂZBOI
+- Rebelii pot declara război pe zona **Sandy Shores**.
