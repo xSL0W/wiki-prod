@@ -22,6 +22,7 @@ outline: false
   --coke: #e4e4e7;
   --lsd: #c084fc;
   --hero: #f87171;
+  --opiu: #dc2626;
   max-width: 960px;
   margin: 0 auto;
   color: var(--text);
@@ -183,7 +184,7 @@ outline: false
 <h1>Droguri &amp; <span>Efecte</span></h1>
 <p class="vdr-lede">Fiecare drog iti da un avantaj real cat timp esti sub efect: mai multa viata, sprint, greutate in inventar sau un recul mai mic. Platesti cu riscul: bad trip, dureri in piept si supradoza. Aici vezi ce face fiecare si cum ajungi la el.</p>
 <ul class="vdr-chips">
-<li><b>5</b> droguri</li>
+<li><b>6</b> droguri</li>
 <li><b>10-30</b> minute de efect</li>
 <li><b>5</b> minute de supradoza</li>
 </ul>
@@ -193,7 +194,8 @@ outline: false
 <li style="--c: var(--meth)"><a href="#metamfetamina" aria-label="Metamfetamina"></a><span class="n">02</span><span class="s">Me</span><span class="l">Metamfetamina</span></li>
 <li style="--c: var(--coke)"><a href="#cocaina" aria-label="Cocaina"></a><span class="n">03</span><span class="s">Co</span><span class="l">Cocaina</span></li>
 <li style="--c: var(--hero)"><a href="#heroina" aria-label="Heroina"></a><span class="n">04</span><span class="s">He</span><span class="l">Heroina</span></li>
-<li style="--c: var(--lsd)"><a href="#lsd" aria-label="LSD"></a><span class="n">05</span><span class="s">Ls</span><span class="l">LSD</span></li>
+<li style="--c: var(--opiu)"><a href="#opiu" aria-label="Opiu"></a><span class="n">05</span><span class="s">Op</span><span class="l">Opiu</span></li>
+<li style="--c: var(--lsd)"><a href="#lsd" aria-label="LSD"></a><span class="n">06</span><span class="s">Ls</span><span class="l">LSD</span></li>
 <li class="na"><span class="l">Efectul activ apare pe HUD si scade pe masura ce trece</span></li>
 </ul>
 </section>
@@ -204,11 +206,12 @@ outline: false
 <li><span class="d" style="--c: var(--meth)">Metamfetamina</span><span class="e">Sprint mai rapid cu 10% si rezistenta</span><span class="t">15 min</span><span class="r"><span class="vdr-risk"><i class="f"></i><i class="f"></i><i class="f"></i><i></i></span></span></li>
 <li><span class="d" style="--c: var(--coke)">Cocaina</span><span class="e">+10 kg in inventar</span><span class="t">30 min</span><span class="r"><span class="vdr-risk"><i class="f"></i><i class="f"></i><i></i><i></i></span></span></li>
 <li><span class="d" style="--c: var(--hero)">Heroina</span><span class="e">Recul mai mic cu 15% la arme</span><span class="t">10 min</span><span class="r"><span class="vdr-risk"><i class="f"></i><i class="f"></i><i class="f"></i><i></i></span></span></li>
+<li><span class="d" style="--c: var(--opiu)">Opiu</span><span class="e">Plantezi si culegi cu o secunda mai repede</span><span class="t">10 min</span><span class="r"><span class="vdr-risk"><i></i><i></i><i></i><i></i></span></span></li>
 <li><span class="d" style="--c: var(--lsd)">LSD (timbru)</span><span class="e">Lucrezi mai repede la unele mese ilegale</span><span class="t">10 min</span><span class="r"><span class="vdr-risk"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i></span></span></li>
 </ul>
 <p class="vdr-note">O noua doza luata cat inca esti sub efect reporneste cronometrul, nu dubleaza bonusul. In schimb, substanta se aduna in corp si creste riscurile.</p>
 <h2 class="vdr-h2" id="fisele-drogurilor"><span>02</span>Fisele drogurilor</h2>
-<p class="vdr-sub">Semintele le cumperi de la un magazin de seminte: unde e, afli in joc. <img class="eg-item" src="/items/empty_drug_bag.webp" alt="">Plicurile goale, hartia, foitele si substantele pentru metamfetamina sunt la <a href="/proprietati/homedepot">Home Depot</a>, iar <img class="eg-item" src="/items/kerosen.webp" alt="">kerosenul la magazinul aeronautic. Ca sa plantezi si sa culegi ai nevoie de un numar minim de ore jucate. Politistii si medicii nu pot lucra la mesele de iarba, metamfetamina, cocaina si heroina.</p>
+<p class="vdr-sub">Semintele le cumperi de la un magazin de seminte: unde e, afli in joc. <img class="eg-item" src="/items/empty_drug_bag.webp" alt="">Plicurile goale, hartia, foitele si substantele pentru metamfetamina sunt la <a href="/proprietati/homedepot">Home Depot</a>, iar <img class="eg-item" src="/items/kerosen.webp" alt="">kerosenul la magazinul aeronautic. Ca sa plantezi si sa culegi ai nevoie de un numar minim de ore jucate. Politistii si medicii nu pot lucra la mesele de iarba, metamfetamina, cocaina, heroina si opiu.</p>
 <div class="vdr-sheets">
 <article class="vdr-sheet" id="iarba" style="--c: var(--weed)">
 <div class="fx"><span class="it"><img class="eg-item" src="/items/joint.webp" alt="">Joint</span><h3>Iarba</h3><span class="big">+40 viata</span><span class="bigl">cate 1 la fiecare 15 secunde, dupa ce termini jointul</span><span class="dur">2 min fumat + 10 min efect</span><p class="vis">Culori mai vii, putin blur. La doze mari camera se misca si apar halucinatii.</p></div>
@@ -226,6 +229,10 @@ outline: false
 <div class="fx"><span class="it"><img class="eg-item" src="/items/plic_heroina.webp" alt="">Plic heroina</span><h3>Heroina</h3><span class="big">-15% recul</span><span class="bigl">la toate armele: tinta mai stabila in lupta</span><span class="dur">10 min</span><p class="vis">O senzatie de plutire, imagine ca prin vis.</p></div>
 <div class="how"><span class="k">Cum o obtii</span><ol class="vdr-chain"><li>Plantezi <b><img class="eg-item" src="/items/seminte_mac.webp" alt="">Seminte mac</b> la plantatia de mac. E un No Man's Land: acolo oricine te poate ataca si jefui.</li><li>Culegi <b><img class="eg-item" src="/items/pastaie_mac.webp" alt="">Pastaie de mac</b>.</li><li>La masa de procesare de langa plantatie faci <b>Plic heroina</b> din pastai, kerosen si plicuri goale.</li><li class="use">Consumi plicul din inventar.</li></ol><p class="bad"><b>Bad trip:</b> prima doza are risc mic, dar fiecare doza luata cat inca esti sub efect il creste.</p></div>
 </article>
+<article class="vdr-sheet" id="opiu" style="--c: var(--opiu)">
+<div class="fx"><span class="it"><img class="eg-item" src="/items/plic_opiu.webp" alt="">Plic opiu</span><h3>Opiu</h3><span class="big">-1 secunda</span><span class="bigl">la fiecare plantare si culegere la plantatii</span><span class="dur">10 min</span><p class="vis">Aceeasi senzatie de plutire ca la heroina.</p></div>
+<div class="how"><span class="k">Cum il obtii</span><ol class="vdr-chain"><li>Plantezi <b><img class="eg-item" src="/items/seminte_mac.webp" alt="">Seminte mac</b> la plantatia de mac, la fel ca pentru heroina.</li><li>Culegi <b><img class="eg-item" src="/items/pastaie_mac.webp" alt="">Pastaie de mac</b>.</li><li>La masa de procesare opiu din Grapeseed faci <b>Plic opiu</b> din 10 pastai si un plic gol. Ai nevoie de 1000 de ore jucate.</li><li class="use">Consumi plicul din inventar.</li></ol><p class="bad"><b>Bad trip:</b> nu are. Dar se aduna in corp ca heroina si te poate baga in supradoza.</p></div>
+</article>
 <article class="vdr-sheet" id="lsd" style="--c: var(--lsd)">
 <div class="fx"><span class="it"><img class="eg-item" src="/items/timbru_lsd.webp" alt="">Timbru LSD</span><h3>LSD</h3><span class="big">Lucrezi mai repede</span><span class="bigl">la mesele de iarba, de metamfetamina, de tigari si de LSD</span><span class="dur">10 min</span><p class="vis">Cele mai puternice halucinatii din joc: culori distorsionate, imagine care respira.</p></div>
 <div class="how"><span class="k">Cum il obtii</span><ol class="vdr-chain"><li>Strangi <b><img class="eg-item" src="/items/ciuperca_halucinogena_a.webp" alt="">ciuperci halucinogene</b> cu <a href="/joburi/ciupercar">jobul de ciupercar</a>.</li><li>La o ferma din Grapeseed le faci <b><img class="eg-item" src="/items/plic_halucinogene.webp" alt="">Plic halucinogene</b>.</li><li>Din plicuri, <b><img class="eg-item" src="/items/paper.webp" alt="">Hartie</b> si <b><img class="eg-item" src="/items/sodium_bicarbonate.webp" alt="">Bicarbonat de sodiu</b> scoti <b>Timbru LSD</b>.</li><li class="use">Consumi timbrul din inventar.</li></ol><p class="bad"><b>Bad trip:</b> cel mai mare risc. Uneori intri in panica: in jurul tau apar siluete care alearga spre tine si tipa, iar tu te ghemuiesti.</p></div>
@@ -239,15 +246,16 @@ outline: false
 </div>
 <div class="vdr-card">
 <h3 class="vdr-h3">Durere in piept</h3>
-<p>Dupa fiecare doza de metamfetamina, cocaina, heroina sau LSD, uneori simti o durere in piept si pierzi putina viata.</p>
+<p>Dupa fiecare doza de metamfetamina, cocaina, heroina, opiu sau LSD, uneori simti o durere in piept si pierzi putina viata.</p>
 </div>
 </div>
 <div class="vdr-od" style="margin-top: 0.8rem">
 <div class="hd">
 <h3 class="vdr-h3">Supradoza</h3>
-<p>Metamfetamina, cocaina, heroina si LSD se aduna in corp. Peste un prag, fiecare doza noua poate declansa o supradoza. Iarba si alcoolul nu intra in calcul.</p>
+<p>Metamfetamina, cocaina, heroina, opiul si LSD-ul se aduna in corp. Peste un prag, fiecare doza noua poate declansa o supradoza. Iarba si alcoolul nu intra in calcul.</p>
 <ul class="vdr-weights" aria-label="Cat de mult impinge fiecare drog spre supradoza">
 <li style="--c: var(--hero)"><span>Heroina</span><span class="bar"><i style="width: 100%"></i></span></li>
+<li style="--c: var(--opiu)"><span>Opiu</span><span class="bar"><i style="width: 100%"></i></span></li>
 <li style="--c: var(--coke)"><span>Cocaina</span><span class="bar"><i style="width: 92%"></i></span></li>
 <li style="--c: var(--meth)"><span>Metamfetamina</span><span class="bar"><i style="width: 77%"></i></span></li>
 <li style="--c: var(--lsd)"><span>LSD</span><span class="bar"><i style="width: 62%"></i></span></li>
@@ -280,6 +288,7 @@ outline: false
 <li style="--c: var(--meth)"><span class="p"><img class="eg-item" src="/items/plic_metamfetamina.webp" alt="">Plic metamfetamina</span><span class="h">300<small>ore</small></span><span class="z">Vespucci</span></li>
 <li style="--c: var(--hero)"><span class="p"><img class="eg-item" src="/items/plic_heroina.webp" alt="">Plic heroina</span><span class="h">350<small>ore</small></span><span class="z">Sandy Shores</span></li>
 <li style="--c: var(--coke)"><span class="p"><img class="eg-item" src="/items/plic_coca.webp" alt="">Plic coca</span><span class="h">500<small>ore</small></span><span class="z">Grove Street</span></li>
+<li style="--c: var(--opiu)"><span class="p"><img class="eg-item" src="/items/plic_opiu.webp" alt="">Plic opiu</span><span class="h">750<small>ore</small></span><span class="z">Sandy Shores</span></li>
 </ul>
 <ul class="vdr-ticks" style="margin-top: 0.9rem">
 <li>Primesti o comanda cu o destinatie. Mergi acolo si predai marfa clientului. Plata vine in <b><img class="eg-item" src="/items/dirtymoney.webp" alt="">bani murdari</b>.</li>
