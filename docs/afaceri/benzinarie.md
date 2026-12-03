@@ -252,13 +252,13 @@ outline: false
 </ol>
 <ul class="bz-owner" style="margin-top:1rem">
 <li class="bz-card"><h3>Anulezi comanda</h3><p>Firma primeste inapoi banii pe litrii care nu au fost livrati.</p></li>
-<li class="bz-card"><h3>Pretul conteaza</h3><p>Fara comanda, statul plateste soferul la orice benzinarie. O comanda platita mai prost decat plateste statul ramane neluata.</p></li>
+<li class="bz-card"><h3>Pretul conteaza</h3><p>Fara comanda, statul plateste soferul la benzinaria aleasa de el. O comanda platita mai prost decat plateste statul ramane neluata.</p></li>
 </ul>
 
 <h2>Benzinariile statului</h2>
 <div class="bz-owner">
 <div class="bz-card"><h3>Fara patron</h3><p>O benzinarie fara patron e a statului. Jucatorii alimenteaza acolo la pretul statului, iar pompele nu raman niciodata fara benzina.</p></div>
-<div class="bz-card"><h3>Livrari fara comanda</h3><p>Soferii de cisterna descarca la orice benzinarie, chiar daca rezervorul e plin. Statul le plateste benzina si o ia el, asa ca rezervorul ramane cum era.</p></div>
+<div class="bz-card"><h3>Livrari fara comanda</h3><p>Fara comanda, soferii de cisterna descarca la benzinaria aleasa de stat, chiar daca rezervorul e plin. Statul le plateste benzina si o ia el, asa ca rezervorul ramane cum era.</p></div>
 </div>
 
 <h2>Tableta firmei</h2>

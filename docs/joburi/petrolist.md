@@ -384,7 +384,7 @@ outline: false
 <li><p><b>Du titeiul la rafinarie</b>, parcheaza langa ea si descarca-l cu furtunul, de la una dintre pompe. Rafinaria nu iti plateste nimic: banii vin la benzinarie.</p></li>
 <li><p><b>Asteapta rafinarea.</b> Titeiul se transforma singur in benzina, pe numele tau. Din titei iese <b>90%</b> benzina.</p></li>
 <li><p><b>Incarca benzina</b> cu furtunul intr-o cisterna goala sau care are deja benzina.</p></li>
-<li><p><b>Livreaza la o benzinarie</b>: o comanda luata de la operatorul rafinariei sau direct la o benzinarie a statului (mai jos).</p></li>
+<li><p><b>Livreaza la o benzinarie</b>: o comanda luata de la operatorul rafinariei, sau benzinaria pe care ti-o da statul (mai jos).</p></li>
 </ol>
 
 <h2>Cat torni in cisterna <span>/ 80%</span></h2>
@@ -420,14 +420,15 @@ outline: false
 <li>Iei comanda de la operatorul rafinariei. Poti avea o singura comanda deodata.</li>
 <li>Ai <b>60 de minute</b> sa o livrezi, altfel se intoarce in lista.</li>
 <li>Primesti banii in banca pentru fiecare litru descarcat.</li>
-<li>Cand rezervorul e plin, descarcarea o plateste statul, iar comanda asteapta sa se faca loc.</li>
+<li>Cand rezervorul e plin, comanda asteapta sa se faca loc.</li>
 </ul>
 </div>
 <div class="pt-role road">
 <div class="who"><h3>Fara comanda</h3><em>Plateste statul</em></div>
-<p>Descarci la orice benzinarie, chiar daca rezervorul ei e plin. Statul iti plateste benzina si o ia el: nu intra in rezervorul benzinariei.</p>
+<p>Cand incarci benzina fara comanda, statul alege la intamplare o benzinarie si ti-o pune pe GPS. Acolo descarci chiar daca rezervorul e plin. Statul iti plateste benzina si o ia el: nu intra in rezervorul benzinariei.</p>
 <ul>
-<li>Poti livra la oricare dintre benzinariile din oras, si la cele unde jucatorii nu pot alimenta.</li>
+<li>Benzinaria poate fi oricare din oras, si una unde jucatorii nu pot alimenta.</li>
+<li>Ramane aceeasi pana golesti cisterna. La alta benzinarie nu poti descarca fara comanda.</li>
 <li>Nu ramai niciodata fara unde sa descarci.</li>
 </ul>
 </div>
@@ -453,6 +454,7 @@ outline: false
 <li><b>Poti varsa titeiul in mare</b> din meniul vehiculului, cand esti la carma. Ce ai varsat e pierdut.</li>
 <li><b>Vinde soferilor, nu statului.</b> Un pret intre cel al statului si cel cu care vinde statul e mai bun pentru amandoi.</li>
 <li><b>Fii atent la ora.</b> Pretul titeiului se schimba la ora fixa. Statul te plateste la pretul din ora in care se termina transferul.</li>
+<li><b>Plata de la stat variaza putin.</b> La fiecare plata, statul iti da pana la 2% mai mult sau mai putin.</li>
 <li><b>Nu umple peste 80%</b> daca nu vrei amenda. Politistii iti pot verifica cisterna.</li>
 </ul>
 
