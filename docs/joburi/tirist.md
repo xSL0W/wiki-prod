@@ -171,7 +171,7 @@ outline: false
 
 <section class="tr-bill">
 <div class="tr-doc"><span>Scrisoare de transport</span><span class="tr-stamp">Job legal</span></div>
-<h1>Tirist - <span class="tr-hours">50h/200h</span></h1>
+<h1>Tirist - <span class="tr-hours">50h/200h/300h</span></h1>
 <p>Iei tirul firmei, cuplezi remorca si duci marfa dintr-un capat al hartii in altul. La destinatie parchezi remorca, iar cu cat o parchezi mai bine, cu atat castigi mai mult.</p>
 <svg class="tr-road" viewBox="0 0 640 150" role="img" aria-label="Un tir cu remorca merge pe autostrada de la punctul de preluare spre destinatie">
 <rect class="asphalt" x="0" y="62" width="640" height="56" rx="6"/>
@@ -207,6 +207,7 @@ outline: false
 <ol class="tr-odo">
 <li><span class="tr-digits"><i>0</i><i>0</i><i>0</i><i class="on">5</i><i class="on">0</i><em>h</em></span><div><strong>Sofer</strong><p>Curse de nivel 1: aprovizionare pentru magazine, depozite si fabrici.</p></div></li>
 <li><span class="tr-digits"><i>0</i><i>0</i><i class="on">2</i><i class="on">0</i><i class="on">0</i><em>h</em></span><div><strong>Sofer avansat</strong><p>Deblocheaza cursele de nivel 2, cu remorci speciale, de exemplu platforma pentru masini.</p></div></li>
+<li><span class="tr-digits"><i>0</i><i>0</i><i class="on">3</i><i class="on">0</i><i class="on">0</i><em>h</em></span><div><strong>Sofer de cisterna</strong><p>Cu camionul tau si o cisterna duci titei din port la rafinarie si benzina la benzinarii. Totul e explicat pe pagina <a href="/joburi/petrolist">Petrolist</a>.</p></div></li>
 </ol>
 <p class="tr-note">Promovarea e automata: cand ai strans orele, vorbesti cu seful tiristilor si urci in grad.</p>
 

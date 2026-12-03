@@ -190,8 +190,9 @@ export default defineConfig({
               { text: 'Gunoier - 30h', link: '/joburi/gunoier' },
               { text: 'Taximetrist - 30h', link: '/joburi/taximetrist' },
               { text: 'Electrician - 35h', link: '/joburi/electrician' },
-              { text: 'Tirist - 50h/200h', link: '/joburi/tirist' },
+              { text: 'Tirist - 50h/200h/300h', link: '/joburi/tirist' },
               { text: 'Mecanic metrou - 400h', link: '/joburi/mecanic-metrou' },
+              { text: 'Petrolist - 600h', link: '/joburi/petrolist' },
               { text: 'Vanator - 750h', link: '/joburi/vanator' },
             ]
           },
@@ -250,6 +251,7 @@ export default defineConfig({
               { text: 'Service auto', link: '/afaceri/service' },
               { text: 'Magazin 24/7', link: '/afaceri/shop' },
               { text: 'Club', link: '/afaceri/club' },
+              { text: 'Benzinarie', link: '/afaceri/benzinarie' },
             ]
           }
         ],
