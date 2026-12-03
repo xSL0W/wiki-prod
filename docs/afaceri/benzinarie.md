@@ -257,7 +257,7 @@ outline: false
 
 <h2>Benzinariile statului</h2>
 <div class="bz-owner">
-<div class="bz-card"><h3>Fara patron</h3><p>O benzinarie fara patron e a statului. Jucatorii alimenteaza acolo la pretul statului, iar pompele nu raman niciodata fara benzina.</p></div>
+<div class="bz-card"><h3>Fara patron</h3><p>O benzinarie fara patron e a statului. Jucatorii alimenteaza acolo la pretul statului, iar pompele nu raman niciodata fara benzina. Banii de la pompa intra tot in contul firmei.</p></div>
 <div class="bz-card"><h3>Livrari fara comanda</h3><p>Fara comanda, soferii de cisterna descarca la benzinaria aleasa de stat, chiar daca rezervorul e plin. Statul le plateste benzina si o ia el, asa ca rezervorul ramane cum era.</p></div>
 </div>
 
@@ -272,7 +272,7 @@ outline: false
 <h2>Locatii</h2>
 <p class="bz-sub">Jucatorii alimenteaza doar aici. Scrie in chat <code>/cod</code> si numarul de mai jos, ca sa pui punct pe harta.</p>
 <ul class="bz-locs">
-<li class="bz-loc"><b>Davis</b><span>Cod postal <code>837</code></span></li>
+<li class="bz-loc"><b>Strawberry</b><span>Cod postal <code>834</code></span></li>
 <li class="bz-loc"><b>Vinewood</b><span>Cod postal <code>592</code></span></li>
 <li class="bz-loc"><b>Morningwood</b><span>Cod postal <code>667</code></span></li>
 <li class="bz-loc"><b>Senora Nord</b><span>Cod postal <code>308</code></span></li>

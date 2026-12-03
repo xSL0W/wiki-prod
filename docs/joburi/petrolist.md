@@ -361,7 +361,7 @@ outline: false
 <li><p><b>Du nava la platforma</b> si opreste-o in zona de incarcare, sub platforma.</p></li>
 <li><p><b>Urca pe platforma</b> si vorbeste cu operatorul macaralei. Alegi nava din lista: ale tale apar primele, dar poti incarca si nava altui jucator.</p></li>
 <li><p><b>Macaraua incarca butoaiele.</b> Cat incarca, te poti misca pe platforma, dar nu poti conduce, iar nava nu porneste. Daca te departezi prea mult sau nava iese din zona, incarcarea se opreste.</p></li>
-<li><p><b>Du nava in port</b>, in zona de acostare, si ancoreaza-o.</p></li>
+<li><p><b>Du nava in port</b>, in zona de acostare, si ancoreaza-o. Dupa incarcare, GPS-ul iti arata drumul spre port.</p></li>
 <li><p><b>Vorbeste cu brokerul</b> si alege ce faci cu titeiul (mai jos).</p></li>
 </ol>
 <p class="pt-sub" style="margin-top:0.9rem">Ce n-ai apucat sa incarci ramane al tau, chiar daca iti cade jocul sau serverul reporneste. Vorbesti din nou cu operatorul, alegi nava si incarcarea continua.</p>
@@ -381,7 +381,7 @@ outline: false
 <li><p><b>Parcheaza camionul</b> cu cisterna cuplata in zona de incarcare din port.</p></li>
 <li><p><b>Cumpara titei de la broker.</b> Ofertele cele mai ieftine sunt sus, iar <b>Statul</b> are mereu titei de vanzare. Alegi oferta si cantitatea.</p></li>
 <li><p><b>Ia furtunul</b> de la una dintre cele trei pompe din port si cupleaza-l la cisterna. Abia acum platesti si curge titeiul. Daca nu se incarca tot, primesti inapoi banii pe ce n-a intrat.</p></li>
-<li><p><b>Du titeiul la rafinarie</b>, parcheaza langa ea si descarca-l cu furtunul, de la una dintre pompe. Rafinaria nu iti plateste nimic: banii vin la benzinarie.</p></li>
+<li><p><b>Du titeiul la rafinarie</b> (dupa ce incarci, GPS-ul te trimite acolo), parcheaza langa ea si descarca-l cu furtunul, de la una dintre pompe. Rafinaria nu iti plateste nimic: banii vin la benzinarie.</p></li>
 <li><p><b>Asteapta rafinarea.</b> Titeiul se transforma singur in benzina, pe numele tau. Din titei iese <b>90%</b> benzina.</p></li>
 <li><p><b>Incarca benzina</b> cu furtunul intr-o cisterna goala sau care are deja benzina.</p></li>
 <li><p><b>Livreaza la o benzinarie</b>: o comanda luata de la operatorul rafinariei, sau benzinaria pe care ti-o da statul (mai jos).</p></li>
@@ -406,7 +406,7 @@ outline: false
 <h2>Furtunul <span>/ TRANSFER</span></h2>
 <ol class="pt-hose">
 <li><p><b>Ia furtunul</b> de la pompa din port sau de la rafinarie. La benzinarie il iei de pe cisterna.</p></li>
-<li><p><b>Cupleaza-l</b> la cisterna (sau, la benzinarie, la oricare pompa). Abia acum incepe transferul.</p></li>
+<li><p><b>Cupleaza-l</b> la cisterna (sau, la benzinarie, la oricare pompa). Cisterna are trei locuri pentru furtun: in spate si pe fiecare parte. Il cuplezi la cel mai apropiat de tine. Abia acum incepe transferul.</p></li>
 <li><p><b>Stai aproape.</b> Cat curge, vehiculele nu pornesc. Daca te departezi prea mult sau un vehicul iese din zona, transferul se opreste, iar ce n-a curs ramane unde era.</p></li>
 <li><p><b>Decupleaza si pune-l la loc</b>, pe pompa sau pe cisterna.</p></li>
 </ol>
