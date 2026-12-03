@@ -78,6 +78,13 @@ outline: false
 .pt-scene .smoke.b { animation-delay: 1.2s; }
 .pt-scene .smoke.c { animation-delay: 2.4s; }
 .pt-scene .pump { fill: var(--fuel); }
+.pt-scene .split { stroke: var(--line); stroke-width: 2; stroke-dasharray: 6 6; }
+.pt-scene .tagbox rect { stroke-width: 1.5; }
+.pt-scene .tagbox text { font: 700 13px var(--mono); letter-spacing: 0.1em; text-anchor: middle; }
+.pt-scene .sea-tag rect { fill: var(--flare-soft); stroke: var(--flare); }
+.pt-scene .sea-tag text { fill: var(--flare); }
+.pt-scene .road-tag rect { fill: var(--fuel-soft); stroke: var(--fuel); }
+.pt-scene .road-tag text { fill: var(--fuel); }
 .pt-scene text { fill: var(--mute); font: 600 11px var(--mono); letter-spacing: 0.08em; }
 @keyframes pt-wave { to { stroke-dashoffset: -48; } }
 @keyframes pt-flicker { from { transform: scale(0.85, 0.8); } to { transform: scale(1.1, 1.15); } }
@@ -238,12 +245,15 @@ outline: false
 
 <section class="pt-hero">
 <div class="pt-tag"><span>Job legal</span><span>Mare · Port · Rafinarie · Benzinarii</span></div>
-<h1>Petrolist <span class="pt-hours">600h</span></h1>
+<h1>Petrolist</h1>
 <p>Titeiul pleaca de pe platforma petroliera din larg, ajunge cu nava in Portul Los Santos, merge cu cisterna la rafinarie iar de acolo benzina ajunge la pompele din oras. Petrolistul aduce titeiul pe mare, soferul de cisterna il duce pe drum. Poti face o singura parte sau tot lantul.</p>
-<svg class="pt-scene" viewBox="0 0 720 210" role="img" aria-label="Platforma petroliera cu flacara, nava care duce butoaie spre port, cisterna pe drum, rafinaria cu fum si o pompa de benzina">
+<svg class="pt-scene" viewBox="0 -44 720 254" role="img" aria-label="Doua parti: pe mare petrolistul, cu 600 de ore jucate, aduce titeiul de la platforma la port; pe drum soferul de cisterna, cu 300 de ore jucate, duce marfa de la port la rafinarie si la benzinarii">
+<line class="split" x1="330" y1="-40" x2="330" y2="210"/>
+<g class="tagbox sea-tag"><rect x="62" y="-38" width="206" height="30" rx="15"/><text x="165" y="-18">PETROLIST · 600H</text></g>
+<g class="tagbox road-tag"><rect x="408" y="-38" width="236" height="30" rx="15"/><text x="526" y="-18">SOFER DE CISTERNA · 300H</text></g>
 <rect class="sea" x="0" y="140" width="330" height="70"/>
 <path class="wave" d="M0 152 H330 M0 172 H330 M0 192 H330"/>
-<path class="land" d="M330 120 H720 V210 H330 Z"/>
+<path class="land" d="M330 140 H720 V210 H330 Z"/>
 <line class="road" x1="345" y1="160" x2="705" y2="160"/>
 <line class="lane" x1="345" y1="160" x2="705" y2="160"/>
 <g>
@@ -262,10 +272,10 @@ outline: false
 <rect class="barrel" x="162" y="128" width="10" height="12" rx="2"/>
 </g>
 <g>
-<rect class="steel" x="300" y="70" width="8" height="70"/>
-<rect class="steel" x="300" y="66" width="70" height="8"/>
-<line x1="356" y1="74" x2="356" y2="104" stroke="#4d6f7c" stroke-width="2"/>
-<rect class="barrel" x="350" y="104" width="12" height="12" rx="2"/>
+<rect class="steel" x="342" y="60" width="8" height="80"/>
+<rect class="steel" x="280" y="56" width="74" height="8"/>
+<line x1="292" y1="64" x2="292" y2="96" stroke="#4d6f7c" stroke-width="2"/>
+<rect class="barrel" x="286" y="96" width="12" height="12" rx="2"/>
 </g>
 <g class="truck">
 <rect class="tank" x="380" y="134" width="64" height="20" rx="10"/>
@@ -275,20 +285,20 @@ outline: false
 <circle class="wheel" cx="462" cy="157" r="5"/>
 </g>
 <g>
-<rect class="steel" x="560" y="60" width="18" height="70"/>
-<rect class="steel" x="584" y="80" width="26" height="50" rx="3"/>
-<rect class="steel" x="540" y="96" width="16" height="34"/>
+<rect class="steel" x="560" y="60" width="18" height="80"/>
+<rect class="steel" x="584" y="80" width="26" height="60" rx="3"/>
+<rect class="steel" x="540" y="96" width="16" height="44"/>
 <circle class="smoke" cx="569" cy="54" r="8"/>
 <circle class="smoke b" cx="569" cy="54" r="8"/>
 <circle class="smoke c" cx="569" cy="54" r="8"/>
 </g>
 <g>
 <rect class="steel" x="660" y="96" width="40" height="6" rx="2"/>
-<rect class="pump" x="672" y="104" width="16" height="26" rx="3"/>
+<rect class="pump" x="672" y="104" width="16" height="36" rx="3"/>
 <rect class="dark" x="676" y="108" width="8" height="7" rx="1"/>
 </g>
 <text x="24" y="204">PLATFORMA</text>
-<text x="272" y="204">PORT</text>
+<text x="340" y="204">PORT</text>
 <text x="528" y="204">RAFINARIE</text>
 <text x="640" y="204">BENZINARIE</text>
 </svg>
