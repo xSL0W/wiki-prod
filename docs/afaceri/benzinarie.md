@@ -97,8 +97,8 @@ outline: false
 .bz-flow .box.me { stroke: var(--neon); }
 .bz-flow .t { fill: #fff; font: 700 15px system-ui, sans-serif; }
 .bz-flow .s { fill: var(--mute); font: 500 12px system-ui, sans-serif; }
-.bz-flow .fuel { fill: none; stroke: var(--amber); stroke-width: 3; stroke-dasharray: 10 8; animation: bz-run 1s linear infinite; }
-.bz-flow .cash { fill: none; stroke: var(--neon); stroke-width: 3; stroke-dasharray: 10 8; animation: bz-run 1s linear infinite reverse; }
+.bz-flow .fuel { fill: none; stroke-linecap: round; stroke: var(--amber); stroke-width: 3; stroke-dasharray: 10 8; animation: bz-run 1s linear infinite; }
+.bz-flow .cash { fill: none; stroke-linecap: round; stroke: var(--neon); stroke-width: 3; stroke-dasharray: 10 8; animation: bz-run 1s linear infinite; }
 .bz-flow .k { font: 700 11px var(--mono); letter-spacing: 0.08em; }
 .bz-flow .k.f { fill: var(--amber); }
 .bz-flow .k.c { fill: var(--neon); }
@@ -188,22 +188,23 @@ outline: false
 
 <h2>Cum circula benzina si banii</h2>
 <div class="bz-flow">
-<svg viewBox="0 0 760 300" role="img" aria-label="Soferul de cisterna aduce benzina de la rafinarie in rezervor; jucatorii cumpara din rezervor si platesc firma; firma plateste comenzile soferului">
-<rect class="box" x="20" y="30" width="190" height="70" rx="12"/>
-<text class="t" x="40" y="60">Rafinarie</text><text class="s" x="40" y="82">titeiul devine benzina</text>
-<rect class="box" x="20" y="200" width="190" height="70" rx="12"/>
-<text class="t" x="40" y="230">Sofer de cisterna</text><text class="s" x="40" y="252">aduce comanda ta</text>
-<rect class="box me" x="285" y="110" width="190" height="80" rx="12"/>
-<text class="t" x="305" y="142">Benzinaria ta</text><text class="s" x="305" y="164">rezervor + contul firmei</text>
-<rect class="box" x="550" y="30" width="190" height="70" rx="12"/>
-<text class="t" x="570" y="60">Jucatori</text><text class="s" x="570" y="82">alimenteaza la pompa</text>
-<path class="fuel" d="M115 100 V200"/>
-<path class="fuel" d="M210 222 C250 222 250 160 285 160"/>
-<path class="fuel" d="M475 140 C515 140 515 65 550 65"/>
-<path class="cash" d="M552 80 C505 80 505 125 477 125"/>
-<path class="cash" d="M285 178 C240 178 240 248 212 248"/>
-<text class="k f" x="122" y="155">BENZINA</text>
-<text class="k c" x="232" y="285">PLATA COMENZII</text>
+<svg viewBox="0 0 840 215" role="img" aria-label="Benzina ajunge de la rafinarie la soferul de cisterna, apoi in rezervorul benzinariei si la jucatori; jucatorii platesc firmei la pompa, iar firma plateste soferului comanda">
+<rect class="box" x="5" y="40" width="170" height="80" rx="12"/>
+<text class="t" x="90" y="74" text-anchor="middle">Rafinarie</text><text class="s" x="90" y="96" text-anchor="middle">titeiul devine benzina</text>
+<rect class="box" x="225" y="40" width="170" height="80" rx="12"/>
+<text class="t" x="310" y="74" text-anchor="middle">Sofer de cisterna</text><text class="s" x="310" y="96" text-anchor="middle">aduce comanda ta</text>
+<rect class="box me" x="445" y="40" width="170" height="80" rx="12"/>
+<text class="t" x="530" y="74" text-anchor="middle">Benzinaria ta</text><text class="s" x="530" y="96" text-anchor="middle">rezervor + contul firmei</text>
+<rect class="box" x="665" y="40" width="170" height="80" rx="12"/>
+<text class="t" x="750" y="74" text-anchor="middle">Jucatori</text><text class="s" x="750" y="96" text-anchor="middle">alimenteaza la pompa</text>
+<path class="fuel" d="M177 80 H223"/>
+<path class="fuel" d="M397 80 H443"/>
+<path class="fuel" d="M617 80 H663"/>
+<path class="cash" d="M730 122 C730 182 550 182 550 122"/>
+<path class="cash" d="M510 122 C510 182 330 182 330 122"/>
+<text class="k f" x="420" y="26" text-anchor="middle">BENZINA</text>
+<text class="k c" x="640" y="204" text-anchor="middle">PLATA LA POMPA</text>
+<text class="k c" x="420" y="204" text-anchor="middle">PLATA COMENZII</text>
 </svg>
 <div class="bz-legend"><span class="f"><i></i>benzina</span><span class="c"><i></i>bani</span></div>
 </div>

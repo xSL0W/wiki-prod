@@ -291,7 +291,7 @@ outline: false
 <section class="ebc-hero">
 <p class="ebc-kicker">Afaceri si locatii</p>
 <h1>Elite Business <span>Center</span></h1>
-<p class="ebc-lede">Elite Business Center se ocupa de afacerile din oras: service-uri, magazine, frizerii, club. Castigi o firma la licitatie, iti faci echipa si o conduci dintr-o tableta: angajati, pontaj, stoc, preturi, facturi si contul firmei.</p>
+<p class="ebc-lede">Elite Business Center se ocupa de afacerile din oras: service-uri, magazine, frizerii, benzinarii, club. Castigi o firma la licitatie, iti faci echipa si o conduci dintr-o tableta: angajati, pontaj, stoc, preturi, facturi si contul firmei.</p>
 <svg class="ebc-city" viewBox="0 0 640 240" role="img" aria-label="Siluetele unor cladiri de birouri noaptea, cu ferestre care se aprind si se sting, si o linie de venit care urca peste oras">
 <defs>
 <linearGradient id="ebc-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0d10"/><stop offset="1" stop-color="#0b0b0d"/></linearGradient>
@@ -310,11 +310,11 @@ outline: false
 <g class="tipgrp"><circle class="pulse" cx="600" cy="40" r="7"/><circle class="tip" cx="600" cy="40" r="5"/></g>
 </svg>
 <ul class="ebc-badges" aria-label="Tipuri de afaceri">
-<li>Service auto</li><li>Magazin 24/7</li><li>Haine</li><li>Arme</li><li>Frizerie</li><li>Tatuaje</li><li>Club</li>
+<li>Service auto</li><li>Magazin 24/7</li><li>Haine</li><li>Arme</li><li>Frizerie</li><li>Tatuaje</li><li>Benzinarie</li><li>Club</li>
 </ul>
 <ul class="ebc-stats">
-<li><b>31</b><span>de afaceri in oras</span></li>
-<li><b>8</b><span>tipuri diferite</span></li>
+<li><b>48</b><span>de afaceri in oras</span></li>
+<li><b>9</b><span>tipuri diferite</span></li>
 <li><b>max. 2</b><span>afaceri pe numele tau</span></li>
 </ul>
 </section>
@@ -348,6 +348,7 @@ outline: false
 <li><span class="t"><a href="/afaceri/gunshop">Magazin de arme</a></span><span class="n">6</span><span class="d">Armele se vand din stocul firmei, la preturile puse de sef.</span></li>
 <li><span class="t"><a href="/afaceri/frizerie">Frizerie</a></span><span class="n">6</span><span class="d">Fiecare tunsoare consuma din stocul de consumabile al frizeriei.</span></li>
 <li><span class="t"><a href="/afaceri/tattoo">Salon de tatuaje</a></span><span class="n">5</span><span class="d">Fiecare tatuaj consuma din stocul de consumabile al salonului.</span></li>
+<li><span class="t"><a href="/afaceri/benzinarie">Benzinarie</a></span><span class="n">5</span><span class="d">Vinzi benzina la pompa, la pretul tau. Rezervorul il umpli cu comenzi de benzina, livrate de soferii de cisterna.</span></li>
 <li><span class="t"><a href="/afaceri/club">Club</a></span><span class="n">1</span><span class="d">Bar cu stoc propriu, bilete la intrare si cabina de DJ.</span></li>
 </ul>
 </div>
