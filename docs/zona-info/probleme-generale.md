@@ -277,7 +277,7 @@ outline: false
 </div></div>
 <p class="pg-label">Ce faci</p>
 <ol class="pg-do">
-<li>Descarca scriptul: <a href="https://jiraeg-j7wl0gw55c3cwjox.fsn1.your-objectstorage.com/cdn/rezolvare_optimizari_net.bat" target="_blank" rel="noopener">rezolvare_optimizari_net.bat</a>.</li>
+<li>Descarca scriptul: <a href="https://cdn.elitegamers.ro/fivem-8zkfaf6f7z9mapzca/game-assets/rezolvare_optimizari_net.bat" target="_blank" rel="noopener">rezolvare_optimizari_net.bat</a>.</li>
 <li>Click dreapta pe fisier, apoi <b>Run as administrator</b>. Fara drepturi de administrator scriptul nu merge.</li>
 <li>Confirma cu <kbd>Y</kbd> si nu inchide fereastra neagra pana nu termina.</li>
 <li>La final apare un mesaj. Cand apesi <b>OK</b>, calculatorul se reporneste singur, asa ca salveaza-ti inainte ce ai deschis.</li>
