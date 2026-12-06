@@ -22,7 +22,7 @@ import RuleBook from '../.vitepress/components/RuleBook.vue'
   - aproba sau respinge noi organizații
   - sancționa abaterile
 
-# 1. Infiintare si statut
+# 1. Înființare și statut
 
 ### 1.1 FAMILIE IC
 - O Familie IC trebuie să aibă minim **10 membri activi** și maxim **25 de membri**.
@@ -68,7 +68,7 @@ import RuleBook from '../.vitepress/components/RuleBook.vue'
 ### 2.4 MEMBRII SINDICATULUI
 - Membrii Sindicatului <span style="color: red;">NU</span> pot fi jigniți, insultați, răniți, loviți sau omorâți sub nicio formă.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Sancțiuni severe pentru întreaga grupare
 :::
 
@@ -81,7 +81,7 @@ Sancțiuni severe pentru întreaga grupare
 - Membrii pun familia **înaintea intereselor personale**.
 - Membrii au obligația de a răspunde la chemările familiei, indiferent de situație.
 
-# 3. Sanctiuni colective
+# 3. Sancțiuni colective
 
 ### 3.1 RESPONSABILITATE COLECTIVĂ
 - Mafiile Neoficiale și Oficiale răspund **colectiv** pentru abaterile membrilor (amenzi<!--, MW-->).
@@ -96,7 +96,7 @@ Sancțiuni severe pentru întreaga grupare
 
 - MW expiră la **X de zile**.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 3 MW acumulate = Închiderea facțiunii
 :::
 -->
@@ -106,11 +106,11 @@ Sancțiuni severe pentru întreaga grupare
 - Amenda se calculează în funcție de stadiul familiei și de gravitatea cazierelor, iar suma exactă este stabilită de Sindicat.
 - Neplata amenzii duce la sancțiuni adiționale.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Amendă către Sindicat
 :::
 
-# 4. Razboi teritorial (Sentinel)
+# 4. Război teritorial (Sentinel)
 
 - Războaiele pentru teritorii sunt gestionate **automat** de sistemul Sentinel, prin **Tableta Sentinel**. Programarea, lotul de luptători, eliminările, câștigătorul și plățile sunt stabilite de server.
 
@@ -183,7 +183,7 @@ Amendă către Sindicat
 - Familiile care dețin teritorii ilegale au datoria de a **proteja oamenii care livrează** și de a **colecta taxele de livrare**.
 - Obligația de a păzi teritoriile ilegale și de a proteja oamenii care livrează se menține în intervalul orar **20:00 - 02:00** în Los Santos și **18:00 - 00:00** pe insula Cayo Perico.
 
-# 5. Rapirea membrilor de rang inalt
+# 5. Răpirea membrilor de rang înalt
 
 ### 5.1 ȚINTE VALIDE
 - **Membrii Sindicatului**
@@ -204,14 +204,14 @@ Amendă către Sindicat
 - Răpitorii negociază direct cu Sindicatul, iar suma se stabilește în funcție de rangul țintei.
 - Plata este suportată de cei care **NU** au reușit să recupereze membrul și de cei care **NU** au răspuns la **Codul Roșu**.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Refuzul de plată = consecințe diplomatice severe
 :::
 
 ### 5.5 CODUL ROȘU
 - Când un membru de rang înalt este răpit, toți membrii disponibili au obligația să răspundă la chemare.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Suportarea unei părți din răscumpărare / Sancțiuni interne pentru absențe repetate
 :::
 
@@ -233,7 +233,7 @@ Suportarea unei părți din răscumpărare / Sancțiuni interne pentru absențe 
   - Familia IC este implicată în scandaluri majore care atrag atenția nedorită
   - Familia IC primește sancțiuni grave (<!--MW sau -->ban membri)
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Confiscarea sau vânzarea forțată a afacerii / Interdicție de a solicita o nouă sponsorizare pe o perioadă stabilită de Sindicat
 :::
 
@@ -243,7 +243,7 @@ Confiscarea sau vânzarea forțată a afacerii / Interdicție de a solicita o no
 - Rebelii pot jefui **doar prin Raid-uri**, pe care le pornesc din **Tableta Rebelilor** (asemănătoare cu Tableta Sentinel).
 - Rebelii prinși jefuind în afara unui Raid primesc **CK** din prima.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 CK
 :::
 

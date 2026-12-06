@@ -157,8 +157,8 @@ export default defineConfig({
             collapsed: true,
             items: [
               { text: 'Regulament General', link: '/zona-info/regulament' },
-              { text: 'Regulament Aditional', link: '/zona-info/regulament-aditional' },
-              { text: 'Regulament Politie', link: '/zona-info/regulament-politie' },
+              { text: 'Regulament Adițional', link: '/zona-info/regulament-aditional' },
+              { text: 'Regulament Poliție', link: '/zona-info/regulament-politie' },
               { text: 'Regulament SMIR', link: '/zona-info/regulament-smir' },
               { text: 'Regulament Mafii', link: '/zona-info/regulament-mafii' },
             ],

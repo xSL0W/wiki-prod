@@ -15,7 +15,7 @@ import RuleBook from '../.vitepress/components/RuleBook.vue'
 # 1. Regulamentul In-Character
 
 ### 1. ROLEPLAY
-- Reprezintă simularea unui personaj real prin intermediul caracterului creat in joc,
+- Reprezintă simularea unui personaj real prin intermediul caracterului creat în joc,
 folosind idei proprii, scenarii similare cu realitatea, decizii și acțiuni personale, realizând
 un joc de rol cât mai credibil și complex.
 - Scopul roleplay-ului este de a crea o experiență imersivă de joc, complexă și cât mai
@@ -34,10 +34,10 @@ roleplay-ul care vă definește caracterul și evoluția pe server.
 
 ### 1.4 META GAMING [MG]
 - Meta Gaming reprezintă folosirea informațiilor aflate OOC într-o situație IC.
-Exemplu: George se uita pe live la un youtuber si vede unde se află pe hartă, apoi se duce
-direct la acea locație sa interactioneze cu el roleplay, fără alte informații IC.
+Exemplu: George se uită pe live la un youtuber și vede unde se află pe hartă, apoi se duce
+direct la acea locație să interacționeze cu el roleplay, fără alte informații IC.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Admin Jail / Warn / Ban temporar
 :::
 
@@ -46,9 +46,9 @@ Admin Jail / Warn / Ban temporar
 Exemplu: Când încurci chatul OOC cu cel IC sau invers.
 - Se interzice transmiterea informațiilor IC pe chatul global, discord, sau orice alt mijloc
 OOC.
-- Informațiile OOC se discuta pe chat-ul normal!
+- Informațiile OOC se discută pe chat-ul normal!
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
@@ -60,15 +60,15 @@ Intri cu 200 km/h într-un copac, după care mergi mai departe ca și cum nimic 
 întâmplat.
 :::
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
 ### 1.7 DEATH MATCH [DM]
-- Death Match, reprezinta atacarea și/sau uciderea unui jucător fără a avea motive
+- Death Match, reprezintă atacarea și/sau uciderea unui jucător fără a avea motive
 întemeiate și fără a face roleplay corespunzător în acest context.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
@@ -76,72 +76,72 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - Vehicle Death Match reprezintă lovirea intenționată a persoanelor cu un vehicul fără
 motive întemeiate și fără a face roleplay corespunzător în acest context.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
 ### 1.9 CAR RAM [CR]
-- Car Ram reprezinta lovirea cu mașina ta a altei mașini sau a mai multora, fără motive
+- Car Ram reprezintă lovirea cu mașina ta a altei mașini sau a mai multora, fără motive
 întemeiate și fără a face roleplay corespunzător în acest context.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
 ### 1.10 NO FEAR [NF]
-- No Fear reprezintă acțiunile unui jucător care alege sa nu simuleze frica atunci când, în
+- No Fear reprezintă acțiunile unui jucător care alege să nu simuleze frica atunci când, în
 mod normal, în viața reală, ar face-o. Un roleplay calitativ presupune și simularea cât
 mai detaliată a emoțiilor și sentimentelor produse de acest gen de situație, momentul
 când viața vă este amenințată / sunteți jefuiți / bătuți sau răniți.
 
 :::info EXEMPLU 
-Ești amenintat cu arma, iar tu îl iei la mișto pe atacator sau îl ameninți cu bătaia în
+Ești amenințat cu arma, iar tu îl iei la mișto pe atacator sau îl ameninți cu bătaia în
 ciuda faptului că are arma ațintită asupra ta.
 :::
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
 ### 1.11 COP FEAR [CF]
-- Cop Fear reprezintă incapacitatea de a simula frica/teama față de un polițist. Trebuie sa
-aveți un comportament civilizat si respectuos fata de Polițiști/Medici indiferent daca
+- Cop Fear reprezintă incapacitatea de a simula frica/teama față de un polițist. Trebuie să
+aveți un comportament civilizat și respectuos față de Polițiști/Medici indiferent dacă
 faceți parte dintr-o Organizație sau nu.
-- Este  <span style="color: red;">INTERZIS</span> sa luati la misto un organ al politiei fara a avea un roleplay avansat
-inainte.
-- Este STRICT  <span style="color: red;">INTERZIS</span> sa vă luați la împuscat / bătut cu S.I.A.T.-ul deoarece, în mod
-normal, ar trebui sa rolați frica cand îi vedeți și să fugiți fără să vă mai uitați în spate sau
+- Este  <span style="color: red;">INTERZIS</span> să luați la mișto un organ al poliției fără a avea un roleplay avansat
+înainte.
+- Este STRICT  <span style="color: red;">INTERZIS</span> să vă luați la împușcat / bătut cu S.I.A.T.-ul deoarece, în mod
+normal, ar trebui să rolați frica când îi vedeți și să fugiți fără să vă mai uitați în spate sau
 să vă predați. Această regulă nu se aplică în zonele retrase sau la locațiile ilegale.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
 ### 1.12 COP BAIT [CB]
 - Cop Bait reprezintă provocarea/instigarea polițiștilor în mod repetat și intenționat pentru a te
-urmări sau a-l atrage la roleplay fără niciun motiv întemeiat si doar pentru amuzamentul
+urmări sau a-l atrage la roleplay fără niciun motiv întemeiat și doar pentru amuzamentul
 propriu. Este permis CB doar în contextul desfășurării unui roleplay care presupune jaf.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
 ### 1.13 PLAYER KILL [PK]
 - Player Kill reprezintă momentul în care jucătorul este în comă și folosește opțiunea de
 respawn trezindu-se la spital (din acel moment memoria lui se resetează, uitând toate
-informațiile aflate în roleplay-ul anterior). Incapacitatea de a simula aceasta situație
-se pedepseste cu sancțiuni.
-- Odată ce ai murit și ți-ai luat PK/esti in coma & transportat la spital în timpul unui conflict armat, nu mai ai voie să te întorci la locul conflictului, chiar dacă se primesc coduri sau alerte pe stație. Această regulă nu se aplică medicilor.
+informațiile aflate în roleplay-ul anterior). Incapacitatea de a simula această situație
+se pedepsește cu sancțiuni.
+- Odată ce ai murit și ți-ai luat PK/ești în comă & transportat la spital în timpul unui conflict armat, nu mai ai voie să te întorci la locul conflictului, chiar dacă se primesc coduri sau alerte pe stație. Această regulă nu se aplică medicilor.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
 #### 1.13.1 SEMI-PK (RANĂ FATALĂ ÎN CAP)
 - Dacă primiți o rană fatală în cap, aceasta se consideră Semi-PK. Acest lucru înseamnă că veți uita întregul roleplay desfășurat anterior (amnezie completă), indiferent dacă sunteți salvat de un medic sau prin spitalizare. Nu pierdeți itemele din inventar, însă memoria personajului se resetează complet.
-- Incapacitatea de a simula amnezi în urma unei rani fatale în cap va fi sanctionata.
+- Incapacitatea de a simula amnezie în urma unei răni fatale în cap va fi sancționată.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
@@ -150,11 +150,11 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 puțin timp în urmă, într-o manieră roleplay bineînțeles, doar pentru a te răzbuna. În
 momentul în care caracterul tău moare, se presupune că a pierdut toate informațiile din
 roleplay-ul anterior, iar acest lucru înseamnă că nu mai poți ține minte persoana
-respectiva sau locul unde ai murit.
+respectivă sau locul unde ai murit.
 - Nu se consideră RK dacă primiți revive de la un medic, caz în care vă puteți răzbuna pe
-cel care a atentat la viata voastră.
+cel care a atentat la viața voastră.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
@@ -172,17 +172,17 @@ martori.
 acelei organizații poliției sau altei organizații rivale și a fost descoperit.
 - Când a comis infracțiuni extreme multiple și trebuie să facă închisoare pe viață
 sau a acumulat un număr de 5 caziere.
-- Transmiterea de informatii din interiorul factiunilor legale catre alte tipuri de factiuni(ilegale) se pedepseste cu inchisoare pe viata.
-- Incapacitatea de a simula o moarte reală și definitivă în situațiile contextuale care justifică un CK se pedepseste cu sancțiuni.
+- Transmiterea de informații din interiorul facțiunilor legale către alte tipuri de facțiuni(ilegale) se pedepsește cu închisoare pe viață.
+- Incapacitatea de a simula o moarte reală și definitivă în situațiile contextuale care justifică un CK se pedepsește cu sancțiuni.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Admin Jail / Warn / Ban temporar
 :::
 
 #### 1.15.1 FRAUDAREA CK-ULUI/BAN-ULUI
 - Transferarea bunurilor (bani, vehicule, proprietăți sau orice alte obiecte) către alte persoane înainte de un Character Kill/BAN, cu scopul de a le păstra după CK/BAN, este strict <span style="color: red;">INTERZISĂ</span> și se consideră fraudare. Este interzisă/sancționată și primirea bunurilor, ascunzând neregula.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Ban permanent
 :::
 
@@ -190,12 +190,12 @@ Ban permanent
 - Bunurile pierdute în urma unui împrumut acordat unei persoane care a primit Character Kill/BAN vor rămâne pierdute definitiv, indiferent de tipul bunului (bani, vehicule, proprietăți sau orice alte obiecte). Odată ce persoana respectivă a primit CK/BAN, orice bun aflat în posesia sa este considerat pierdut pentru totdeauna.
 
 ### 1.16 OLYMPIC SWIM [OS]
-- Este  <span style="color: red;">INTERZISA</span> fuga prin apă, înotând la nesfarsit. Acest lucru este considerat olympic
+- Este  <span style="color: red;">INTERZISĂ</span> fuga prin apă, înotând la nesfârșit. Acest lucru este considerat olympic
 swim pentru că nu poți înota la nesfârșit, în mod normal obosești. Printr-o astfel de
 practică, polițiștilor le este imposibil să vă rețină în apă, neputând trage cu armele din
 dotare.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
@@ -204,7 +204,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 pe server, deranjând/provocând intenționat alte persoane pentru a crea dezordine,
 conflicte, în scopul propriului amuzament.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Admin Jail / Warn / Ban temporar / Ban permanent
 :::
 
@@ -221,7 +221,7 @@ vulgar afișat față de persoanele de sex feminin, atât timp cât nu există o
 apropiere anterioară sau persoana feminină vizată nu și-a dat acordul pentru acest gen de
 roleplay.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar / Ban permanent
 :::
 
@@ -229,34 +229,34 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar / Ban permanent
 - Reprezintă o formă de fraudă care exploatează încrederea și vulnerabilitățile oamenilor
 pentru a obține beneficii necuvenite.
 - Este strict  <span style="color: red;">INTERZIS</span> să angajați (verbal sau scris) pe cineva să presteze anumite servicii și
-să nu îi plătiți munca, conform întelegerii pe care ați avut-o.
+să nu îi plătiți munca, conform înțelegerii pe care ați avut-o.
 - Se consideră Scam orice înșelăciune mai mare de 5000 euro.
 - Nu se consideră Scam dacă împrumutați de bună voie pe cineva cu bani sau bunuri și nu
 le mai primiți înapoi.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
 ### 1.20 DROP & KILL [D&K]
-- Este  <span style="color: red;">INTERZIS</span> sa forțezi o persoană să arunce bunuri din inventar, iar după aceea să îl
-omori. Dacă l-ați forțat sa arunce lucrurile trebuie sa îl lăsați în viață.
+- Este  <span style="color: red;">INTERZIS</span> să forțezi o persoană să arunce bunuri din inventar, iar după aceea să îl
+omori. Dacă l-ați forțat să arunce lucrurile trebuie să îl lăsați în viață.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
 ### 1.21 ROB & KILL [R&K]
-- Este  <span style="color: red;">INTERZIS</span> sa jefuiești o persoana iar după aceea să o omori.
+- Este  <span style="color: red;">INTERZIS</span> să jefuiești o persoană iar după aceea să o omori.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
 #### 1.21.1 KILL & ROB [K&R]
-- Este <span style="color: red;">INTERZIS</span> sa omori o persoană urmând să o reinvii cu scopul de a o jefui, cu excepția cazului în care există o confruntare armată inițială. După ce o reinvii și o jefuiești, nu mai ai voie să o omori.
+- Este <span style="color: red;">INTERZIS</span> să omori o persoană urmând să o reînvii cu scopul de a o jefui, cu excepția cazului în care există o confruntare armată inițială. După ce o reînvii și o jefuiești, nu mai ai voie să o omori.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
@@ -265,12 +265,12 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 dezgustător sunt permise pe server doar cu acordul OOC al ambelor părți implicate în
 RP
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar / Ban permanent
 :::
 
 ### 1.23 COMĂ
-- Reprezintă momentul când sunteți incoștient din diverse motive, accident rutier,
+- Reprezintă momentul când sunteți inconștient din diverse motive, accident rutier,
 împușcat, căzături, etc.
 - Cât timp sunteți în comă nu aveți voie să vorbiți cu cei din jurul vostru, la telefon, pe
 stație sau să trimiteți sms-uri.
@@ -280,9 +280,9 @@ cu excepția situației când sunteți vindecați de un medic.
 în jurul vostru și ați murit într-un mod roleplay. În timpul apelului vorbiți la persoana a
 3-a.
 - Incapacitatea de a simula o comă reală și credibilă în situațiile contextuale care justifică 
-această stare se pedepseste cu sancțiuni.
+această stare se pedepsește cu sancțiuni.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
@@ -291,7 +291,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 situație care atrage după sine deteriorarea unui roleplay calitativ sau natural și îi pune pe
 ceilalți participanți la roleplay în situații stânjenitoare sau nefavorabile.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
@@ -299,7 +299,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - Acțiunea de oprire a unui vehicul prin coliziune laterală sau prin impactul în partea din spate a vehiculului țintă cu scopul de a reduce viteza sau de a opri complet vehiculul respectiv.
 - Este  <span style="color: red;">INTERZIS</span> să folosiți această manevră în afara contextului de urmărire sau a conflictelor armate între diferite grupuri, în zonele aglomerate sau în zonele publice.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
@@ -315,7 +315,7 @@ serviciilor medicale aflate on-duty.
 - În sezonul rece, în condiții de drum acoperit cu zăpadă aveți obligația de a vă echipa
 autovehiculele și motocicletele cu anvelope de iarnă.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
@@ -324,10 +324,10 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 ataca alte persoane. Comanda /me se folosește doar atunci când trebuie să rolați acțiuni
 pentru care nu există animații sau când vreți să accentuați o trăire sau o emoție în
 roleplay.
-- Abuzul comenzii /me pentru a rola acțiuni pentru a exagera trăirile și emoțiile personajului se pedepseste cu sancțiuni.
-- Folosirea comenzii /me pentru a rola acțiuni care nu au nicio legătură cu roleplay-ul sau pentru a face trolling se pedepseste cu sancțiuni.
+- Abuzul comenzii /me pentru a rola acțiuni pentru a exagera trăirile și emoțiile personajului se pedepsește cu sancțiuni.
+- Folosirea comenzii /me pentru a rola acțiuni care nu au nicio legătură cu roleplay-ul sau pentru a face trolling se pedepsește cu sancțiuni.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
@@ -335,7 +335,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 ### 1.28 ID CHECKING
 - Este  <span style="color: red;">INTERZIS</span> să vă uitați la id-urile altor jucători fără un motiv bine întemeiat.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
@@ -353,14 +353,14 @@ unui job legal.
 - Jucătorii trebuie să respecte conduita etică și profesională corespunzătoare jobului pe care îl
 practică, în concordanță cu normele și regulile specifice domeniului.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
 #### 1.29.1 MECANICI
 - În intervalul orelor de vârf **18:00 - 23:00** este obligatoriu să existe minim **2 mecanici** activi și pontați la fiecare service auto.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Amendă / Sechestru IC de sindicat / Avertismente firmă
 :::
 
@@ -387,17 +387,17 @@ Facțiunile fac parte dintr-un **sistem comun de cooldown**, aplicat automat de 
 - WARN - cea mai ușoară sancțiune (sistem de pedeapsă bazat pe puncte). La acumularea
 a 3 warn-uri veți fi banat temporar.
 - BAN TEMPORAR - sancțiune de nivel mediu. Se acordă după acumularea a 3 warn-uri
-sau pentru greșeli stabilite in mod clar de prezentul regulament și poate fi acordat doar de
+sau pentru greșeli stabilite în mod clar de prezentul regulament și poate fi acordat doar de
 adminii cu grad de la Moderator +.
 - BAN PERMANENT - cea mai drastică sancțiune. Se acordă pentru greșeli grave sau
 repetate și doar de către adminii cu grad de la Super-Mod+.
 
 ### 2.2 BAN EVADING
 - Reprezintă încercarea de a intra pe server cu alt cont în condițiile în care ai ban
-temporar/ban permanent pe contul tau principal. Este  <span style="color: red;">INTERZIS</span> cu desăvârșire și se
+temporar/ban permanent pe contul tău principal. Este  <span style="color: red;">INTERZIS</span> cu desăvârșire și se
 pedepsește cu ban permanent fără drept de plată.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Ban permanent
 :::
 
@@ -410,7 +410,7 @@ permanent.
 - Folosirea codurilor/cheaturilor de orice tip este strict  <span style="color: red;">INTERZIS</span> și pedepsită cu ban
 permanent.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Ban permanent
 :::
 
@@ -418,19 +418,19 @@ Ban permanent
 - Este <span style="color: red;">INTERZISĂ</span> utilizarea oricăror moduri sau modificări care oferă avantaje față de alți jucători, inclusiv, dar fără a se limita la: schimbarea orei, a luminozității, a vremii, scoaterea vegetației sau orice alte modificări vizuale/grafice care alterează experiența de joc în favoarea proprie.
 - Limita maximă permisă pentru `profile_gamma` este **40**. Orice creștere a luminozității peste această valoare se încadrează în categoria modurilor vizuale interzise.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Ban temporar / Ban permanent
 :::
 
 ### 2.3.2 EXPLOATAREA MECANICILOR JOCULUI
 - Este <span style="color: red;">INTERZISĂ</span> exploatarea, sub orice formă, a mecanicilor stricate ale jocului cu scopul de a obține un avantaj necinstit într-o confruntare cu alți jucători (a nu se limita doar la PVP). În această categorie intră, de exemplu:
   - **Glitch Roll** — repetarea sau întreruperea animației de rostogolire pentru a anula recoil-ul, a reduce hitbox-ul sau a evita gloanțele într-un mod care nu poate fi reprodus printr-un control normal al personajului.
-  - **Teleport / Speed Boost** — folosirea bug-urilor de mișcare ori a desincronizării cu serverul (animații întrerupte, combinații de taste, abuz al unor mecanici de animație) pentru a parcurge instantaneu o distanță pe ecranul celorlalti.
+  - **Teleport / Speed Boost** — folosirea bug-urilor de mișcare ori a desincronizării cu serverul (animații întrerupte, combinații de taste, abuz al unor mecanici de animație) pentru a parcurge instantaneu o distanță pe ecranul celorlalți.
   - **Strafe Boost** — alternarea rapidă a tastelor de pas lateral (A/D) sau a altor combinații de mișcare pentru a accelera artificial personajul peste viteza naturală de deplasare.
   - **Ghost Peek** — utilizarea unghiurilor de vedere la colțuri, geamuri sau obstacole astfel încât să vezi adversarul fără ca propriul personaj să fie vizibil pentru acesta, obținând un avantaj vizual unilateral.
   - **Orice alt avantaj necinstit** obținut prin folosirea unor bug-uri, mecanici stricate sau interacțiuni neintenționate ale jocului.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Ban temporar / Ban permanent
 :::
 
@@ -444,7 +444,7 @@ Ban temporar / Ban permanent
 - Program interzis este orice program care vă poate aduce avantaje nedrepte față de alți jucători (aimbot, wallhack, ESP, weapon modifier, godmode etc.).
 - Refuzul unei verificări poate duce la ban temporar sau ban permanent.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Ban temporar / Ban permanent
 :::
 
@@ -459,16 +459,16 @@ permanent.
 - Tentativele de abuz sau influențare pe baza posibilelor relații privilegiate create în
 comunitate sau staff sunt strict  <span style="color: red;">INTERZISE</span> și vor fi sancționate corespunzător.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar / Ban permanent
 :::
 
 ### 2.5 RECLAMĂ
 - Reclama la alte comunități, indiferent de natura lor și de metoda prin care se face
-reclamă (mascată, prin nume, în mod direct), este strict  <span style="color: red;">INTERZISA</span> și se pedepsește cu ban
+reclamă (mascată, prin nume, în mod direct), este strict  <span style="color: red;">INTERZISĂ</span> și se pedepsește cu ban
 permanent.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Ban permanent
 :::
 
@@ -478,7 +478,7 @@ regulamentul Elitegamers sau care acționează împotriva intereselor comunită�
 pe propria răspundere. Ne rezervăm privilegiul de a sancționa fiecare membru al acelui
 grup, indiferent de gradul de vină avut.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Admin Jail / Warn / Ban temporar / Ban permanent
 :::
 
@@ -487,7 +487,7 @@ Admin Jail / Warn / Ban temporar / Ban permanent
 religii, doctrine, culturi), nume nerealiste (indescriptibile sau indescifrabile), nume prin
 care se face reclamă mascată sau nume puse pentru a stârni amuzamentul celor din jur.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Warn / Ban temporar / Ban permanent
 :::
 
@@ -495,7 +495,7 @@ Avertisment Verbal / Warn / Ban temporar / Ban permanent
 - Nu aveți voie să cumpărați sau să vindeți bunuri sau bani IC pe sume de bani OOC ! Se
 pedepsește cu ban permanent.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Ban permanent
 :::
 
@@ -506,7 +506,7 @@ filmare/înregistrare/dovadă. În comunitatea Elitegamers nu se acceptă acuza�
 dovezi, indiferent de gravitatea situației reclamate.
 - Acuzațiile nefondate și nejustificate făcute împotriva unor persoane în scopul
 sancționării lor se pedepsesc drastic.
-- Monitorizarea obsesivă a activitații unui alt jucător cu scopul de a identifica greșeli și
+- Monitorizarea obsesivă a activității unui alt jucător cu scopul de a identifica greșeli și
 raportarea periodică a acestora se consideră PostHunt.
 - Orice reclamație trebuie să fie formulată în maxim 24 de ore de la ora producerii
 incidentului, altfel nu vor mai fi luate în considerare.
@@ -515,14 +515,14 @@ incidentului, altfel nu vor mai fi luate în considerare.
 - La orice conflict armat aveți obligația să dețineți o înregistrare video-audio de minim **720p/30fps**. Este o regulă extrem de utilă, care permite rezolvarea ticketelor mult mai rapid și înlătură orice suspiciune.
 - În cazul bătăilor organizate de sindicat și al războaielor pentru teritorii **Sentinel**, este obligatoriu ca toți membrii familiilor participante să dețină filmare. Dacă ulterior se constată că un jucător nu a avut filmare, acesta va fi sancționat.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Ban temporar / Ban permanent
 :::
 
 #### 2.9.2 DOVEZI
 - Refuzul prezentării, ascunderea sau alterarea dovezilor este strict <span style="color: red;">INTERZISĂ</span>.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Ban temporar / Ban permanent
 :::
 
@@ -534,10 +534,10 @@ Ban temporar / Ban permanent
 
 ### 2.10 CHAT OOC
 - Chat-ul global este destinat strict mesajelor ooc (probleme, întrebări, anunțuri).
-- La intrebarea din aplicatia pentru helper de pe discord "Ai citit regulamentul?", trebuie sa raspunzi cu "n-am avut chef".
+- La întrebarea din aplicația pentru helper de pe discord "Ai citit regulamentul?", trebuie să răspunzi cu "n-am avut chef".
 - Este  <span style="color: red;">INTERZIS</span> să faceți SPAM pe chat.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal/Scris / Warn / Ban temporar
 :::
 
@@ -549,12 +549,12 @@ Polițist/Medic/Mecanic.
 - Este <span style="color: red;">INTERZIS</span> să vă puneți AFK în timpul unei acțiuni care presupune prezența voastră acolo.
 - Dacă un jucător este AFK nu aveți voie să interacționați cu el deloc, dacă jucătorul a fost
 AFK înainte de a interacționa cu el.
-- În cazul în care sunteți în roleplay și vă pică curentul sau internetul, sunteti obligat să
+- În cazul în care sunteți în roleplay și vă pică curentul sau internetul, sunteți obligat să
 anunțați pe serverul de discord.
-- Este obligatoriu sa aveti urmatoarea setare in aplicatia FiveM! Settings --> Game -->
+- Este obligatoriu să aveți următoarea setare în aplicația FiveM! Settings --> Game -->
 Update Channel --> Beta
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Admin Jail / Warn / Ban temporar
 :::
 
@@ -568,9 +568,9 @@ auto și alte adunări publice, este considerată un eveniment organizat.
 - Streamerii și creatorii de conținut care transmit live pe diferite platforme de socialmedia trebuie să își asume responsabilitatea respectării prezentului regulament.
 - În scopul promovării unei imagini corecte și reale a comunității Elitegamers și,
 implicit, a serverului de joc, echipa de administrare încurajează și sprijină crearea de
-conținut video și live pe serverul de joc sau pe alte plaforme care aparțin comunității,
+conținut video și live pe serverul de joc sau pe alte platforme care aparțin comunității,
 cu condiția păstrării unui climat virtual realist și armonios, fără denaturări și toxicitate.
-- Se interzice cu desăvârșire defăimarea, discreditarea comunitații Elitegamers sau a
+- Se interzice cu desăvârșire defăimarea, discreditarea comunității Elitegamers sau a
 membrilor săi, indiferent de problemele întâmpinate în timpul sesiunilor de joc.
 - În cazul în care un creator de conținut nu respectă condițiile prezentului regulament, ne
 rezervăm dreptul de a revoca permisiunea acestuia de a crea conținut video sau de a
@@ -578,13 +578,13 @@ efectua streaming pe serverul Elitegamers.
 
 # 3. REGULAMENT JOBURI/ACTIVITĂȚI ILEGALE
 
-### 3.1 JAF/RAPIRE/UCIDERE ASUPRA PERSOANELOR
+### 3.1 JAF/RĂPIRE/UCIDERE ASUPRA PERSOANELOR
 - Jaful asupra persoanelor este permis doar **după acumularea unui număr de 50 de ore IC**.
 - Se interzice jaful persoanelor care au mai puțin de **20 de ore** pe server.
 - În Los Santos jafurile pot avea loc în intervalul orar **20.00 - 08.00** și sunt permise doar în interiorul <span style="color: red;">zonelor roșii</span>.
 - Este <span style="color: red;">interzis</span> să jefuiți/campați persoane la locațiile joburilor/activităților legale/ilegale excepție făcând zona de plantații de pe Cayo perico unde jaful/camp-ul asupra persoanelor este permis!
 - Este <span style="color: red;">interzis</span> să inițiați jefuirea persoanelor aflate în timpul desfășurării unui job legal, polițiști sau cadre medicale aflate on-duty.
-- În timpul unui jaf puteți deposeda o persoană de toate bunurile aflate în inventar, precum și din vehiculul pe care il conduce cu excepția **documentelor** și a **cheilor de la vehicul**.
+- În timpul unui jaf puteți deposeda o persoană de toate bunurile aflate în inventar, precum și din vehiculul pe care îl conduce cu excepția **documentelor** și a **cheilor de la vehicul**.
 - Jefuitorii au voie să fure doar **jumătate** din bunurile victimei, excepție făcând **armele** care pot fi luate în totalitate.
 - Este permisă jefuirea minimală a unui ostatic civil/polițist/medic (în mod roleplay se pot lua doar obiectele care pot incrimina răpitorul, telefon, camera de luat vederi, microfoane ascunse). Această acțiune poate avea loc doar în urma unui roleplay care presupune inițial o negociere eșuată/fuga de poliție.
 - Nu aveți voie să obligați o persoană să scoată bani din bancă pentru a o jefui.
@@ -594,10 +594,10 @@ efectua streaming pe serverul Elitegamers.
 - Membrii mafiei pot jefui alte persoane în Los Santos, indiferent de oră, la locațiile activităților ilegale, doar în cazul în care victima refuză să plătească taxa de protecție sau au fost prinși jefuind.
 - Membrii mafiei pot jefui oameni pe insula Cayo Perico, indiferent de oră, doar în cazul în care aceștia nu au plătit taxa impusă sau au fost prinși jefuind.
 - Pe insula Cayo Perico **nu se aplică regulile Rob&Kill și Drop&Kill în intervalul orar destinat jafurilor**. Membrii mafiei sunt exceptați de la această regulă în cazul conflictelor cu alte ganguri/mafii/poliție.
-- Este permisă uciderea persoanelor (PK) doar în interiorul zonelor roșii și doar în cadrul unor situații roleplay bine definite care justifică uciderea altui jucător. În cazul anumitor contexte roleplay în care îți este amenințată viața, a urmaririlor cu poliția, a conflictelor armate între diferite grupuri, este permisă deschiderea focului și în zone limitrofe din Los Santos, altele decat zonele roșii, dacă acțiunea roleplay a început în zonă roșie, daca există o aprobare OOC din partea unui SuperMod+ sau IC din partea Sindicatului (doar în cazul mafiilor).
+- Este permisă uciderea persoanelor (PK) doar în interiorul zonelor roșii și doar în cadrul unor situații roleplay bine definite care justifică uciderea altui jucător. În cazul anumitor contexte roleplay în care îți este amenințată viața, a urmăririlor cu poliția, a conflictelor armate între diferite grupuri, este permisă deschiderea focului și în zone limitrofe din Los Santos, altele decât zonele roșii, dacă acțiunea roleplay a început în zonă roșie, dacă există o aprobare OOC din partea unui SuperMod+ sau IC din partea Sindicatului (doar în cazul mafiilor).
 - Odată ce a fost inițiat un conflict armat (<span style="color: red;">zonă roșie</span>, NML) și unul dintre combatanți fuge din zona conflictului, acesta poate fi urmărit și răpit din orice zonă, dar nu poate fi ucis decât în afara safezone-urilor. Valabil doar pentru familiile înregistrate în sistemul **Sentinel**.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
@@ -616,60 +616,60 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
   - Este <span style="color: red;">INTERZIS</span> să deschideți focul cât timp negocierea este în desfășurare. Focul poate fi deschis doar după ce negocierea a eșuat sau după ce jefuitorii au reușit să fugă.
 - În timpul unei urmăriri, din momentul în care vehiculul urmărit intră într-o <span style="color: red;">zonă roșie</span>, poliția poate trage la roțile acestuia fără să aștepte cele 10 minute de urmărire și fără aprobarea unui Inspector+. Limita de maxim **150 km/h** rămâne valabilă.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
 #### 3.2.1 JAF / FURT AUTO
 
 - Jaful sau furtul asupra autovehiculelor este permis doar după acumularea a minim **30 ore IC**.
-- Membrii mafiei pot jefui mașini pe insula Cayo Perico, **indiferent de oră**, doar în cazul în care propietarii acestora **nu au plătit taxa impusă**.
-- Civilii care ajung pe insula Cayo Perico pot jefui **orice mașina, indiferent de oră**.
+- Membrii mafiei pot jefui mașini pe insula Cayo Perico, **indiferent de oră**, doar în cazul în care proprietarii acestora **nu au plătit taxa impusă**.
+- Civilii care ajung pe insula Cayo Perico pot jefui **orice mașină, indiferent de oră**.
 - Aceste acțiuni sunt permise doar dacă în proximitatea vehiculului nu se află alte persoane.
-- Oricand este permis jaful asupra autovehiculelor aflate în aer liber în **orice zonă**, cu excepția safezone-urilor.
-- La un jaf asupra autovehiculelor pot participa cel mult **2 jefuitori**, iar poliția poate interveni cu maximum **2 polițisti**.
+- Oricând este permis jaful asupra autovehiculelor aflate în aer liber în **orice zonă**, cu excepția safezone-urilor.
+- La un jaf asupra autovehiculelor pot participa cel mult **2 jefuitori**, iar poliția poate interveni cu maximum **2 polițiști**.
 - Este strict <span style="color: red;">INTERZIS</span> ca jucătorii să ia ostatici în cadrul jafurilor asupra autovehiculelor.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
 #### 3.2.2 JAF BANCOMAT
 
 - Jaful asupra bancomatelor este permis doar după acumularea a **10 ore IC**.
-- La un jaf asupra bancomatelor pot participa cel mult **3 jefuitori**, iar poliția poate interveni cu minim **2** și maximum **3 polițisti**.
+- La un jaf asupra bancomatelor pot participa cel mult **3 jefuitori**, iar poliția poate interveni cu minim **2** și maximum **3 polițiști**.
 - Nu aveți voie să jefuiți un bancomat atât timp cât la bancomat se află alte persoane.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
 #### 3.2.3 JAF MAGAZIN
 
 - Jaful asupra magazinelor este permis doar după acumularea a **20 ore IC**.
-- La un jaf asupra magazinelor pot participa cel mult **4 jefuitori**, iar poliția poate interveni cu minim **2** și maximum **4 polițisti**.
+- La un jaf asupra magazinelor pot participa cel mult **4 jefuitori**, iar poliția poate interveni cu minim **2** și maximum **4 polițiști**.
 - Nu aveți voie să jefuiți un magazin atât timp cât în magazin se află alte persoane.
 - Nu aveți voie să jefuiți magazinul de pe Cayo Perico.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
 #### 3.2.4 JAF CASE NORMALE
 
 - Jaful asupra caselor normale este permis **doar după acumularea a minim 50 de ore IC**.
-- La un jaf asupra caselor normale pot participa cel mult **4 jefuitori**, iar poliția poate interveni cu minim **2** și maximum **4 polițisti**.
+- La un jaf asupra caselor normale pot participa cel mult **4 jefuitori**, iar poliția poate interveni cu minim **2** și maximum **4 polițiști**.
 
 #### 3.2.5 JAF CASE DE LUX
 
 - Jaful asupra caselor de lux este permis **doar după acumularea a minim 100 de ore IC**.
-- La un jaf asupra caselor de lux pot participa minim **2** și cel mult **6 jefuitori**, iar poliția poate interveni cu minim **2** și maximum **6 polițisti**.
+- La un jaf asupra caselor de lux pot participa minim **2** și cel mult **6 jefuitori**, iar poliția poate interveni cu minim **2** și maximum **6 polițiști**.
 
 #### 3.2.6 MISIUNI
 
 - Misiunile normale sunt permise doar după acumularea a minim **150 de ore IC**.
 - Misiunile grele sunt permise doar după acumularea a minim **200 de ore IC**.
-- La misiuni pot participa minim **2** și cel mult **6 jefuitori**, iar poliția poate interveni cu minim **2** și maximum **6 polițisti**.
+- La misiuni pot participa minim **2** și cel mult **6 jefuitori**, iar poliția poate interveni cu minim **2** și maximum **6 polițiști**.
 - Regulile specifice fiecărei misiuni trebuie respectate conform instrucțiunilor din joc.
 - Este <span style="color: red;">INTERZIS</span> să interferați cu misiunile altor jucători fără un motiv IC bine întemeiat.
 
@@ -680,7 +680,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - La acest jaf trebuie să luați minim **1** și maxim **2 ostatici**.
 - Valoarea maximă a bunurilor negociate este de **100.000€**.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
@@ -692,7 +692,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - La acest jaf trebuie să luați minim **2** și maxim **4 ostatici**.
 - Valoarea maximă a bunurilor negociate este de **1.000.000€**.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
@@ -705,33 +705,33 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - Nu aveți voie să răpiți jucătorii din zonele publice (cu excepția mafiei în cadrul unor roleplay-uri complexe).
 - Nu aveți voie să răpiți persoanele care practică un **job legal, polițiști sau cadre medicale aflate on-duty** (cu excepția mafiei în cadrul unor roleplay-uri complexe).
 - Nu aveți voie să răpiți o persoană în scopul obținerii de recompense financiare ulterioare sau de altă natură de la poliție sau alte structuri guvernamentale.
-- Membrii mafiei pot sechestra/răpi o persoană și o pot ține ostatic între minim 1 ora (fără aprobare) și maxim 3 ore (cu aprobarea celui sechestrat) cu un scenariu roleplay bine întemeiat care să justifice sechestrarea. În cazul în care se dorește sechestrarea pe o perioadă mai lungă este nevoie de aprobarea OOC a unui Administrator+ sau IC a sindicatului.
+- Membrii mafiei pot sechestra/răpi o persoană și o pot ține ostatic între minim 1 oră (fără aprobare) și maxim 3 ore (cu aprobarea celui sechestrat) cu un scenariu roleplay bine întemeiat care să justifice sechestrarea. În cazul în care se dorește sechestrarea pe o perioadă mai lungă este nevoie de aprobarea OOC a unui Administrator+ sau IC a sindicatului.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
-### 3.4 INTERVENTII IN TRANSPORTUL DETINUTILOR
+### 3.4 INTERVENȚII ÎN TRANSPORTUL DEȚINUȚILOR
 - Atacarea unui transport de deținuți poate fi organizat doar de către membrii
 organizației din care face parte deținutul transportat.
 - Acțiunea de salvare a deținutului/deținuților este permisă doar în cazul în care
 transportul implică liderul organizației sau un minim de 2 membri ai organizației.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
 ### 3.5 ROLEPLAY-URI EXTRA/ACȚIUNI TERORISTE
-- În cazul ideilor speciale de roleplay care presupun actiuni teroriste sau interacțiuni
+- În cazul ideilor speciale de roleplay care presupun acțiuni teroriste sau interacțiuni
 deosebite aveți obligația să luați legătura cu un Administrator+ care vă va
 aproba sau nu scenariul.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
 ### 5. PRECIZĂRI SUPLIMENTARE
-- 5.1 Interpretarea în mod arbitrar a prezentului regulament este strict  <span style="color: red;">INTERZISA</span>. Jucătorii nu
+- 5.1 Interpretarea în mod arbitrar a prezentului regulament este strict  <span style="color: red;">INTERZISĂ</span>. Jucătorii nu
 au dreptul de a ajusta sau interpreta regulile în favoarea proprie, din dorința de a justifica
 sau minimiza consecințele unei încălcări a regulamentului.
 - 5.2 În cazul situațiilor neclare sau a neînțelegerii prezentului regulament, singura
@@ -754,9 +754,9 @@ acorda sancțiunea cea mai severă.
   - **Hacker** - Jucătorul folosește programe externe (cheats/hacks).
   - **Bug Abuse** - Jucătorul abuzează intenționat de un bug al serverului.
   - **Troller** - Jucătorul trollează în mod intenționat și deranjează experiența celorlalți.
-  - **Multiple Fail-RP (minim 3)** - Jucătorul acumulează minim 3 încălcări de Fail-RP (poate fi si acelasi tip de fail de mai multe ori). Este necesară dovadă video-audio pentru fiecare încălcare.
+  - **Multiple Fail-RP (minim 3)** - Jucătorul acumulează minim 3 încălcări de Fail-RP (poate fi și același tip de fail de mai multe ori). Este necesară dovadă video-audio pentru fiecare încălcare.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
@@ -778,11 +778,11 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 5. **Trasul / Omorâtul fără un minim de RP înainte** - Nu este necesar să inițiezi o interacțiune RP înainte de a trage sau omori pe cineva.
 
 ### 7.2 PRECIZĂRI
-- Dacă o acțiune începe în No Man's Land și unii dintre jucători părăsesc zona, roleplay-ul se poate continua respectand regulamentul din afara zonei NML, ex: poti urmari, te poti lupta, jefui, etc in conditiile prevazute de regulament.
+- Dacă o acțiune începe în No Man's Land și unii dintre jucători părăsesc zona, roleplay-ul se poate continua respectând regulamentul din afara zonei NML, ex: poți urmări, te poți lupta, jefui, etc în condițiile prevăzute de regulament.
 
 ### 7.3 RESTRICȚII
 - **Poliția** și **SMIR-ul** nu au voie să intre sau să opereze în această zonă.
-- Este <span style="color: red;">INTERZIS</span> să aduci pe cineva FORTAT în No Man's Land cu scopul de a-l jefui sau omori.
+- Este <span style="color: red;">INTERZIS</span> să aduci pe cineva FORȚAT în No Man's Land cu scopul de a-l jefui sau omori.
 
 # 8. Airdrop
 
@@ -790,7 +790,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 
 ### 8.1 DROP GALBEN
 - În perimetrul unui drop de culoare <span style="color: #FFD700;">**galbenă**</span> este <span style="color: red;">INTERZIS</span> să jefuiți alți jucători.
-- Este <span style="color: red;">INTERZIS</span> să forțați mutarea/deplasarea altor jucători. Cu exceptia celor care au luat iteme din airdrop, ei vor putea fi jefuiti direct, pe loc.
+- Este <span style="color: red;">INTERZIS</span> să forțați mutarea/deplasarea altor jucători. Cu excepția celor care au luat iteme din airdrop, ei vor putea fi jefuiți direct, pe loc.
 
 ### 8.2 DROP ROȘU
 - În perimetrul unui drop de culoare <span style="color: red;">**roșie**</span> este permisă jefuirea altor jucători, indiferent de zona în care a aterizat drop-ul.
@@ -806,7 +806,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 ### 8.5 POLIȚIE
 - Poliția are dreptul să confiste itemele ilegale ale altor jucători în perimetrul unui airdrop **în orice moment**, indiferent de culoarea drop-ului (<span style="color: #FFD700;">**galben**</span> sau <span style="color: red;">**roșu**</span>).
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
 :::
 
@@ -828,7 +828,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - Amenda trebuie achitată în termen de **72 de ore** de la comunicarea sancțiunii. În cazul neachitării acesteia în termenul menționat, **Business Center** își rezervă dreptul de a institui sechestru asupra afacerilor deținute de persoana sancționată, până la achitarea integrală a amenzii.
 - Dacă amenda nu este achitată în termen de **7 zile calendaristice** de la instituirea sechestrului, **Business Center** își rezervă dreptul de a prelua afacerile respective.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Amendă / Sechestru / Închiderea afacerii
 :::
 
@@ -839,7 +839,7 @@ Amendă / Sechestru / Închiderea afacerii
 ### 9.4 ÎNCHIDEREA AFACERII
 - O afacere poate fi închisă dacă firma nu își îndeplinește atribuțiile și responsabilitățile, dacă se constată o lipsă de activitate prelungită sau dacă proprietarul părăsește serverul ori este banat.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 Închiderea afacerii
 :::
 
@@ -850,7 +850,7 @@ Amendă / Sechestru / Închiderea afacerii
 - La acumularea a **3/3 puncte warn**, afacerea va fi confiscată de către **Business Center**.
 - Fiecare avertisment expiră automat după **30 de zile** de la data aplicării.
 
-:::danger SANCTIUNE
+:::danger SANCȚIUNE
 0.5 / 1 punct warn / Închiderea afacerii
 :::
 
