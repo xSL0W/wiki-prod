@@ -102,7 +102,7 @@ outline: false
 <div>
 <p class="asv-kicker">Afaceri · Locatii</p>
 <h1>Service auto</h1>
-<p class="asv-lede">Un service e o firma de mecanici. Angajatii repara masini, schimba piese, ridica masini pentru Impound si fac tuning. Tot ce tine de munca de mecanic e pe pagina dedicata.</p>
+<p class="asv-lede">Un service e o firma de mecanici. Angajatii repara masini, schimba piese, ridica masini pentru Impound, monteaza tuning si fac misiuni pentru localnici. Tot ce tine de munca de mecanic e pe pagina dedicata.</p>
 <div class="asv-cta"><a href="/joburi/mecanic">Jobul de mecanic</a></div>
 </div>
 <svg class="asv-art" viewBox="0 0 280 190" role="img" aria-label="Turometru cu acul in miscare">
@@ -119,8 +119,8 @@ outline: false
 </svg>
 </section>
 <ul class="asv-facts">
-<li><b>6</b><span>service-uri in oras</span></li>
-<li><b>6</b><span>toate au si atelier de tuning</span></li>
+<li><b>5</b><span>service-uri in oras</span></li>
+<li><b>5</b><span>toate au atelier de tuning si cabina de vopsit</span></li>
 <li><b>5</b><span>categorii de piese la furnizor</span></li>
 </ul>
 <h2>Ce gasesti la un service</h2>
@@ -129,7 +129,7 @@ outline: false
 <h3>Pentru clienti</h3>
 <ul class="asv-list">
 <li><b>Reparatii si revizii</b>Mecanicii pun masina pe tester, schimba piesele uzate, caroseria si fac revizia.</li>
-<li><b>Tuning</b>La fiecare service iti modifici masina. Firma primeste o parte din fiecare modificare.</li>
+<li><b>Tuning</b>La fiecare service iti comanzi piesele si le platesti la mecanic, care ti le monteaza. Comanda o faci doar cand e un mecanic al acelui service in tura. Detalii la <a href="/general/tuning">Tuning</a>.</li>
 <li><b><img class="eg-item" src="/items/pos_terminal.webp" alt="">Plata cu Terminalul POS</b>Mecanicul iti trimite factura, iar tu o accepti sau o refuzi.</li>
 <li><b>Politie si medici de serviciu</b>Facturile de la service le plateste statul, pana la o limita pe persoana, intr-un interval de timp. Peste ea, platesti tu.</li>
 </ul>
@@ -138,7 +138,9 @@ outline: false
 <h3>Pentru firma</h3>
 <ul class="asv-list">
 <li><b>Bani din facturi</b>Factura data de un mecanic intra in contul firmei, iar mecanicul primeste o parte din ea.</li>
-<li><b>Bani din tuning</b>Partea firmei creste cu fiecare angajat pontat aflat la cel mult 100 m de service, pana la o limita.</li>
+<li><b>Bani din tuning</b>Toata plata unei comenzi intra in contul firmei. Din ea, firma plateste piesele la furnizor si da mecanicului o parte pentru fiecare piesa montata.</li>
+<li><b>Misiuni NPC</b>Din plata fiecarei misiuni, o parte intra in contul firmei, iar restul il ia mecanicul.</li>
+<li><b>Puncte</b>In tableta, la angajati, vezi punctele fiecarui mecanic: apelurile acceptate si misiunile NPC terminate.</li>
 <li><b>Depozit comun si seif</b>Depozitul de piese e al tuturor angajatilor. Seiful il deschid doar patronul si sefii.</li>
 <li><b>Salarii</b>Angajatii pontati primesc salariul din contul firmei, la fiecare payday.</li>
 </ul>
@@ -161,7 +163,6 @@ outline: false
 <ul class="asv-locs">
 <li class="asv-loc"><b>Service Bennys</b><span>Cod postal <code>851</code></span><em>Tuning</em></li>
 <li class="asv-loc"><b>Service Rockford</b><span>Cod postal <code>627</code></span><em>Tuning</em></li>
-<li class="asv-loc"><b>Mirror Customs</b><span>Cod postal <code>587</code></span><em>Tuning</em></li>
 <li class="asv-loc"><b>Service Cypress Flats</b><span>Cod postal <code>804</code></span><em>Tuning</em></li>
 <li class="asv-loc"><b>Service Murrieta Heights</b><span>Cod postal <code>768</code></span><em>Tuning</em></li>
 <li class="asv-loc"><b>Service Sandy</b><span>Cod postal <code>317</code></span><em>Tuning</em></li>

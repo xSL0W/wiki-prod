@@ -264,7 +264,7 @@ outline: false
 <div class="mc-tiles">
 <div class="mc-tile">
 <h3><span>OBD</span>Diagnoza</h3>
-<p>Foloseste <b><img class="eg-item" src="/items/t1ger_diagnostictool.webp" alt="">Tester Auto</b> la capota sau de pe scaunul soferului. Se deschide tableta cu paginile Defecte, Date live, Revizii, Istoric si Fisa de lucru. Cu <kbd>ALT</kbd> folosesti cursorul.</p>
+<p>Foloseste <b><img class="eg-item" src="/items/t1ger_diagnostictool.webp" alt="">Tester Auto</b> la capota sau de pe scaunul soferului. Se deschide tableta cu paginile Defecte, Date live, Revizii, Istoric si Fisa de lucru. Cu <kbd>ALT</kbd> folosesti cursorul. Daca l-ai folosit din greseala, foloseste-l din nou: opresti verificarea sau pui tableta deoparte.</p>
 </div>
 <div class="mc-tile">
 <h3><span>LST</span>Agenda de lucru</h3>
@@ -295,6 +295,10 @@ outline: false
 <p>Cand cineva cheama un mecanic, apelul apare in aplicatia de apeluri, pe <kbd>F7</kbd>. Acolo il accepti.</p>
 </div>
 <div class="mc-tile">
+<h3><span>Localnicii</span>Misiuni NPC</h3>
+<p>Cat esti in tura primesti si apeluri de la NPC-uri, tot pe <kbd>F7</kbd>. Le accepti ca pe orice apel, iar pasii misiunii apar pe ecran si se bifeaza pe masura ce lucrezi. Daca renunti din aplicatie, pleci la peste 400 m de masina clientului sau iesi din tura, misiunea se anuleaza.</p>
+</div>
+<div class="mc-tile">
 <h3><span>IMP</span>Impound</h3>
 <p>Politia cere ridicarea unor masini. Accepti apelul, gasesti masina, o duci la parcarea Impound si alegi <b>Livreaza vehiculul</b>.</p>
 </div>
@@ -306,12 +310,33 @@ outline: false
 <h3><span>TUN</span>Tuning</h3>
 <p>Doar mecanicii monteaza <b><img class="eg-item" src="/items/stancerkit.webp" alt="">Kitul stancer</b>, cu care reglezi rotile din meniul lui. <b><img class="eg-item" src="/items/antilag.webp" alt="">Antilag</b>-ul se pune doar pe masini cu turbo.</p>
 </div>
+<div class="mc-tile">
+<h3><span>ORD</span>Comenzi de tuning</h3>
+<p>Clientul isi face comanda la service si iti da bonul. Il incasezi la <b>Terminalul POS</b>, apoi comanzi piesele din tableta firmei, la <b>Furnizor</b>, cu codul de pe bon. Cand folosesti bonul din inventar, codul se copiaza singur. Piesele ajung in depozitul firmei.</p>
+<p>Pe ecran ai lista comenzii: incasarea, comanda de piese si cate un rand pentru fiecare piesa de montat. Piesele le montezi in ce ordine vrei.</p>
 </div>
+<div class="mc-tile">
+<h3><span>FIT</span>Montajul pieselor</h3>
+<p>Foloseste piesa langa masina clientului. Pe jos apar marcaje rosii: mergi pe ele si montajul porneste singur, fara nicio tasta. Cu <kbd>X</kbd> anulezi cat timp mergi.</p>
+<p>Vopseaua merge doar in cabina de vopsit a service-ului. Rotile, franele si suspensiile le montezi cu masina pe <b>Cricul Auto</b> sau pe elevatorul ridicat. Motorul, caroseria si interiorul cu masina jos. Engine swap-ul cere <b>Macara de motor</b>. Toate astea le faci doar la service-ul unde s-a facut comanda.</p>
+</div>
+</div>
+
+<h2><small>Localnici</small>Misiuni NPC</h2>
+<ul class="mc-pay">
+<li><b>Tractare</b>: incarci masina stricata pe platforma sau o legi cu chinga si o duci la service-ul tau. O lasi oprita langa service, jos de pe platforma, si vorbesti cu seful firmei. Daca masina dispare cat e legata, chinga se desface singura.</li>
+<li><b>Reparatie pe drum</b>: clientul te asteapta in masina. O verifici cu Tester Auto sau cu inspectia caroseriei: agenda de lucru iti arata exact piesele stricate. Le schimbi din meniul masinii, fara piese din inventar. Dupa ultima piesa, clientul pleaca.</li>
+<li><b>Tuning</b>: iei piesa de la seful firmei, mergi la client si o montezi, apoi vorbesti cu el. Clientii cer un claxon, geamuri fumurii sau faruri xenon.</li>
+<li><b>Dezmembrare</b>: o masina abandonata te asteapta intr-un loc de fier vechi. Dezmembrezi toate rotile, usile, capota si portbagajul. La final vorbesti cu cumparatorul, care plateste fiecare piesa.</li>
+</ul>
+<p class="mc-lead">Fiecare apel acceptat si fiecare misiune NPC terminata iti aduc <b>puncte</b>. Conducerea firmei le vede in tableta, la angajati. Un apel de la un jucator valoreaza mai mult decat o misiune NPC.</p>
 
 <h2><small>Venit</small>De unde vin banii</h2>
 <ul class="mc-pay">
 <li><b>Salariu</b>, cat timp esti in tura.</li>
 <li><b>Facturi</b> date clientilor cu <b><img class="eg-item" src="/items/pos_terminal.webp" alt="">Terminalul POS</b>. Primesti o parte din fiecare.</li>
+<li><b>Piese de tuning montate</b>: pentru fiecare piesa dintr-o comanda primesti o parte din pretul ei, din contul firmei.</li>
+<li><b>Misiuni NPC</b>: plata se imparte intre tine si firma, iar tu iei partea mai mare.</li>
 <li><b>Livrari la Impound</b>, platite dupa masina adusa.</li>
 </ul>
 

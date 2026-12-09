@@ -173,11 +173,12 @@ outline: false
 <section class="tng-hero">
 <div class="tng-hero-grid">
 <div>
-<p class="tng-kicker">Garaj · Piese · Dyno</p>
+<p class="tng-kicker">Comanda · Piese · Dyno</p>
 <h1>Tuning <em>la service</em></h1>
-<p class="tng-lede">Duci masina la un atelier de tuning, te urci la volan si alegi piesele din meniu. Vezi fiecare piesa pe masina inainte s-o cumperi, iar tot ce cumperi ramane salvat pe masina.</p>
+<p class="tng-lede">Duci masina la un service, alegi piesele din meniu si le vezi pe masina. Faci o comanda, o platesti la mecanic, iar el iti monteaza piesele una cate una.</p>
 <div class="tng-cta">
 <a href="#tng-unde">Unde tunezi</a>
+<a class="alt" href="#tng-comanda">Comanda</a>
 <a class="alt" href="#tng-perf">Performanta</a>
 <a class="alt" href="#tng-stancer">Stancer</a>
 </div>
@@ -205,7 +206,7 @@ outline: false
 </svg>
 </div>
 <ul class="tng-facts">
-<li><b>6</b><span>service-uri cu atelier de tuning</span></li>
+<li><b>5</b><span>service-uri cu atelier de tuning</span></li>
 <li><b>3</b><span>sectiuni in meniu: Reparatii, Aspect, Performanta</span></li>
 <li><b>4</b><span>trepte de turbina</span></li>
 <li><b>82</b><span>culori chameleon</span></li>
@@ -216,7 +217,6 @@ outline: false
 <ul class="tng-shops">
 <li class="dyno">Strawberry<small>tuning + dyno</small></li>
 <li class="dyno">Burton<small>tuning + dyno</small></li>
-<li class="dyno">East Vinewood<small>tuning + dyno</small></li>
 <li class="dyno">Murrieta Heights<small>tuning + dyno</small></li>
 <li>Cypress Flats<small>tuning</small></li>
 <li>Grapeseed<small>tuning</small></li>
@@ -224,35 +224,56 @@ outline: false
 <div class="tng-how">
 <div class="tng-card">
 <h3>Ateliere fara firma</h3>
-<p>Barcile se tuneaza in port, avioanele la aeroportul din Los Santos. Pe Cayo Perico ai un atelier pentru masini si unul pentru avioane. Mai e un atelier langa sectia de politie din Vespucci.</p>
+<p>Pe Cayo Perico ai un atelier pentru masini si unul pentru avioane. Mai e un atelier langa sectia de politie din Vespucci. Aici cumperi singur piesele, fara mecanic.</p>
+<p>In port si la aeroportul din Los Santos doar vezi cum arata piesele pe barca sau pe avion, nu cumperi nimic.</p>
 </div>
 <div class="tng-card">
 <h3>Cum intri in meniu</h3>
-<p>Intra cu masina pe marcajul rosu, la volan. Cand apare <b>Tuneaza masina</b>, apasa <kbd>E</kbd>. Masina se opreste pe loc si camera trece in jurul ei.</p>
+<p>Intra cu masina pe marcajul rosu, la volan, sau stai pe jos langa masina ta. Cand apare <b>Tuneaza masina</b>, apasa <kbd>E</kbd>. Masina se opreste pe loc.</p>
+<p>Daca nu e niciun mecanic al acelui service in tura, meniul doar iti arata piesele pe masina. Comanda o faci cand vine unul.</p>
 </div>
 </div>
 <h2 class="tng-h2"><span>02</span>Cine poate tuna</h2>
 <div class="tng-who">
 <div class="tng-card">
 <h3>Proprietarul</h3>
-<p>Iti tunezi singur masina ta, fara mecanic. Masina altcuiva nu o poti tuna.</p>
+<p>Comanzi piesele pentru masina ta si le platesti la mecanic. Pe masina altcuiva nu poti face comanda.</p>
 </div>
 <div class="tng-card amber">
 <h3>Mecanicul</h3>
-<p>Un mecanic tuneaza orice masina. Doar el poate folosi stancerul si dyno-ul. Despre job: <a href="/joburi/mecanic">Mecanic</a>.</p>
+<p>Mecanicul in tura iti incaseaza comanda, cere piesele la furnizor si ti le monteaza. Isi poate face comanda si pe masina lui. Doar el foloseste stancerul si dyno-ul. Despre job: <a href="/joburi/mecanic">Mecanic</a>.</p>
 </div>
 <div class="tng-card grey">
 <h3>Masini de job</h3>
 <p>Masinile de politie le tuneaza doar politistii, iar pe cele de ambulanta doar medicii. Primesc doar piese de aspect. Alte masini de job nu se tuneaza.</p>
 </div>
 </div>
-<h2 class="tng-h2"><span>03</span>Meniul de tuning</h2>
-<p class="tng-sub">Cand alegi o piesa, o vezi direct pe masina. O platesti doar cand o cumperi.</p>
+<h2 class="tng-h2" id="tng-comanda"><span>03</span>Comanda la service</h2>
+<p class="tng-sub">La service nu cumperi piesele din meniu. Faci o comanda, iar mecanicul o incaseaza si iti monteaza piesele.</p>
+<ol class="tng-steps">
+<li>Alegi piesele din meniu. Fiecare piesa aleasa intra in <b>cos</b>, in dreapta. Cu <kbd>H</kbd> te muti pe cos, unde stergi o piesa cu <kbd>Delete</kbd>.</li>
+<li>Apesi <kbd>Y</kbd> ca sa finalizezi. Primesti un <b>bon</b> cu un cod de 6 litere. Inca nu platesti nimic.</li>
+<li>Da bonul mecanicului. El ti-l incaseaza la <b>Terminalul POS</b>, tu accepti plata si primesti <b>chitanta</b>. Bonul si chitanta au numele tau si codul comenzii.</li>
+<li>Mecanicul comanda piesele cu codul de pe bon si ti le monteaza pe masina, una cate una. Vopseaua se pune doar in cabina de vopsit a service-ului.</li>
+<li>Cand ultima piesa e montata, comanda se inchide si primesti un mesaj.</li>
+</ol>
+<div class="tng-two" style="margin-top:0.8rem">
+<div class="tng-card">
+<h3>Vezi comanda</h3>
+<p>Mergi langa masina ta si alege <b>Vezi comanda</b>. Vezi ce piese sunt montate si ce mai e de facut.</p>
+</div>
+<div class="tng-card">
+<h3>Anulezi comanda</h3>
+<p>Tot din <b>Vezi comanda</b> o anulezi. Iti primesti banii inapoi pentru piesele care nu sunt montate inca.</p>
+</div>
+</div>
+<h2 class="tng-h2"><span>04</span>Meniul de tuning</h2>
+<p class="tng-sub">Cand alegi o piesa, o vezi direct pe masina. Ce nu comanzi sau nu cumperi dispare cand inchizi meniul.</p>
 <div class="tng-menu">
 <div class="tng-card">
 <h3>Reparatii <small>self-service</small></h3>
 <ul class="tng-chips"><li>Motor</li><li>Caroserie</li><li>Parti principale</li><li>Parti de service</li></ul>
-<p style="margin-top:0.6rem">O reparatie dureaza 30 de secunde. Merge doar cand sunt putini mecanici de serviciu. Pe Cayo Perico merge oricand.</p>
+<p style="margin-top:0.6rem">O reparatie dureaza 30 de secunde. Merge doar cand sunt putini mecanici de serviciu. Pe Cayo Perico merge oricand. In meniul de comanda de la service nu ai reparatii: le face mecanicul.</p>
 </div>
 <div class="tng-card">
 <h3>Aspect exterior <small>vizual</small></h3>
@@ -271,8 +292,10 @@ outline: false
 <span><kbd>C</kbd> camera libera</span>
 <span><kbd>V</kbd> schimbi camera</span>
 <span><kbd>G</kbd> statistici</span>
+<span><kbd>H</kbd> cosul comenzii</span>
+<span><kbd>Y</kbd> finalizezi comanda</span>
 </div>
-<h2 class="tng-h2" id="tng-perf"><span>04</span>Performanta: viteza maxima</h2>
+<h2 class="tng-h2" id="tng-perf"><span>05</span>Performanta: viteza maxima</h2>
 <p class="tng-sub">Fiecare masina are o viteza maxima. Motorul, transmisia, suspensiile, turbina si engine swap-ul o ridica. Franele si blindajul nu schimba viteza maxima.</p>
 <div class="tng-dyno">
 <ul class="tng-bars">
@@ -301,7 +324,7 @@ outline: false
 <p>Motocicletele primesc din start bonusul de engine swap si de turbina Ultimate.</p>
 </div>
 </div>
-<h2 class="tng-h2"><span>05</span>Aspect</h2>
+<h2 class="tng-h2"><span>06</span>Aspect</h2>
 <div class="tng-two">
 <div class="tng-card">
 <h3>Vopsea si lumini</h3>
@@ -322,7 +345,7 @@ outline: false
 </ul>
 </div>
 </div>
-<h2 class="tng-h2"><span>06</span>Piese premium</h2>
+<h2 class="tng-h2"><span>07</span>Piese premium</h2>
 <p class="tng-sub">Le iei din <a href="/zona-info/store">Magazin</a>, cu EG Coins. Nu le poti da altcuiva, arunca sau vinde in Piata.</p>
 <div class="tng-two">
 <div class="tng-card">
@@ -338,7 +361,7 @@ outline: false
 <p>Pops & bangs si flacari colorate pe evacuare. Ai nevoie de turbina montata. Tot ce trebuie sa stii e pe pagina <a href="/general/antilag">Antilag</a>.</p>
 </div>
 </div>
-<h2 class="tng-h2" id="tng-stancer"><span>07</span>Stancer si dyno</h2>
+<h2 class="tng-h2" id="tng-stancer"><span>08</span>Stancer si dyno</h2>
 <div class="tng-two">
 <div class="tng-card">
 <h3>Stancer</h3>
@@ -348,30 +371,32 @@ outline: false
 </div>
 <div class="tng-card">
 <h3>Dyno</h3>
-<p>Standul dyno e la service-urile din Strawberry, Burton, East Vinewood si Murrieta Heights. Il folosesc doar mecanicii angajati la acel service.</p>
+<p>Standul dyno e la service-urile din Strawberry, Burton si Murrieta Heights. Il folosesc doar mecanicii angajati la acel service.</p>
 <p>Urca masina pe stand si apasa <kbd>E</kbd> pe <b>Test dyno</b>. Testul dureaza 15 secunde, iar televizorul din atelier arata puterea si cuplul masinii.</p>
 </div>
 </div>
-<h2 class="tng-h2"><span>08</span>Plata si salvare</h2>
+<h2 class="tng-h2"><span>09</span>Plata si salvare</h2>
 <div class="tng-two">
 <div class="tng-card">
 <h3>Cine plateste</h3>
 <ul class="tng-list">
-<li>Platesti cand cumperi piesa, intai din cash, apoi din banca.</li>
+<li>La service platesti toata comanda o data, cand mecanicul iti incaseaza bonul. Banii se iau intai din cash, apoi din banca.</li>
 <li>Pretul depinde de valoarea masinii si de piesa aleasa.</li>
-<li>Cand un mecanic iti tuneaza masina, el plateste piesele. Ti le poate cere apoi printr-o factura pe Terminalul POS.</li>
-<li>Service-ul primeste o parte din fiecare piesa vanduta in atelierul lui.</li>
+<li>Banii intra in contul service-ului. Din ei, service-ul plateste piesele la furnizor, iar mecanicul primeste o parte pentru fiecare piesa montata.</li>
+<li>La atelierele fara firma platesti fiecare piesa cand o cumperi.</li>
 </ul>
 </div>
 <div class="tng-card">
 <h3>Salvare si proba</h3>
 <ul class="tng-list">
-<li>Piesele cumparate se salveaza pe masina cand inchizi meniul, chiar daca iesi de pe server in timp ce tunezi.</li>
+<li>La service, fiecare piesa se salveaza pe masina cand mecanicul o monteaza.</li>
+<li>La atelierele fara firma, piesele cumparate se salveaza cand inchizi meniul</li>
+<li>Piesele pe care doar le-ai probat in meniu nu se salveaza niciodata, nici daca parchezi masina in garaj.</li>
 <li>La dealer, butonul <b>Tuning</b> iti arata cum arata masina tunata, inainte s-o cumperi. Acolo nu platesti si nu se salveaza nimic.</li>
 </ul>
 </div>
 </div>
-<h2 class="tng-h2"><span>09</span>Limite</h2>
+<h2 class="tng-h2"><span>10</span>Limite</h2>
 <div class="tng-card tng-warn">
 <ul class="tng-list">
 <li>Barcile, elicopterele, avioanele, bicicletele si masinile de Cayo primesc doar piese de aspect.</li>
