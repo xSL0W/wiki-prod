@@ -224,8 +224,7 @@ outline: false
 <div class="tng-how">
 <div class="tng-card">
 <h3>Ateliere fara firma</h3>
-<p>Pe Cayo Perico ai un atelier pentru masini si unul pentru avioane. Mai e un atelier langa sectia de politie din Vespucci. Aici cumperi singur piesele, fara mecanic.</p>
-<p>In port si la aeroportul din Los Santos doar vezi cum arata piesele pe barca sau pe avion, nu cumperi nimic.</p>
+<p>Barcile se tuneaza in port, avioanele la aeroportul din Los Santos. Pe Cayo Perico ai un atelier pentru masini si unul pentru avioane. Mai e un atelier langa sectia de politie din Vespucci. La aceste ateliere iti cumperi singur piesele, fara mecanic.</p>
 </div>
 <div class="tng-card">
 <h3>Cum intri in meniu</h3>
