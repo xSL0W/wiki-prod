@@ -253,6 +253,8 @@ CK
 - Dacă rebelii rămân în Los Santos sau pe Cayo Perico peste cele 30 de minute, **toți membrii Sentinel** îi văd pe hartă.
 - Când un Raid este activ, toate familiile Sentinel sunt **obligate** să colaboreze ca să-i prindă pe rebeli.
 - Cât ține Raid-ul, oricine poate fura direct pe teritoriul respectiv, cu **G - Fură**.
+- Zona Raid-ului este cea marcată cu **roșu** pe hartă.
+- Este <span style="color: red;">INTERZIS</span> să muți pe cineva din afara zonei de Raid în interiorul ei pentru a jefui o persoană.
 
 ### 7.3 REGULI DE TRAGERE
 - Rebelii pot trage doar în persoanele care:
