@@ -380,7 +380,7 @@ outline: false
 <div class="vtr-split">
 <div class="vtr-card">
 <h3 class="vtr-h3">Rezervari</h3>
-<p>Sindicatul pune in calendar activitati pe care familiile le rezerva pe intervale fixe, de exemplu un jaf la banca. Calendarul il gasesti in tableta, la <b>Rezervari</b>.</p>
+<p>Sindicatul pune in calendar activitati pe care familiile le rezerva pe intervale fixe. Calendarul il gasesti in tableta, la <b>Rezervari</b>.</p>
 <ul class="vtr-ticks">
 <li>Doar seful familiei face sau anuleaza o rezervare.</li>
 <li>Poti rezerva pentru azi si urmatoarele 2 zile.</li>

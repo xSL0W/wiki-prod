@@ -258,9 +258,6 @@ outline: false
 <li class="bvd-rule"><b>Unul singur pe server.</b><p>Merge un singur jaf de banca odata. Dupa fiecare jaf urmeaza o pauza pentru toate bancile. Cat timp ruleaza, nu porneste nici jaful la bijuterii.</p></li>
 <li class="bvd-rule"><b>Nu pot intra</b><p>politistii si medicii (SMIR). Daca un singur membru nu se califica, echipa vede cine si de ce, iar jaful nu porneste.</p></li>
 </ul>
-<div class="bvd-warn">
-<p><b>Rezervarea in Sentinel.</b> Inainte de jaf, liderul factiunii rezerva un interval in calendarul din Sentinel. La pornire confirmi ca echipa ta este cea programata. Daca pornesti jaful fara rezervare valida, primesti sanctiune.</p>
-</div>
 
 <h2>Ce iei in geanta</h2>
 <p class="bvd-p">Lista exacta, cu cate bucati iti trebuie, o vezi in meniu la <b>Obiecte necesare</b>. Obiectele de hacking se consuma doar cand reusesti.</p>
