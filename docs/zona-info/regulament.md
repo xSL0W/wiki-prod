@@ -458,6 +458,12 @@ comunității sau a adminilor pe diferite canale OOC interne și externe
 permanent.
 - Tentativele de abuz sau influențare pe baza posibilelor relații privilegiate create în
 comunitate sau staff sunt strict  <span style="color: red;">INTERZISE</span> și vor fi sancționate corespunzător.
+- Crearea de controverse pe canalele publice de Discord/alte platforme legate de comunitate (de exemplu general-chat), prin care îți
+descarci frustrările în loc să deschizi un ticket de reclamație, singura cale oficială a comunității,
+este strict  <span style="color: red;">INTERZISĂ</span> și se sancționează cu ban temporar sau permanent.
+- Să te descarci în mod public nu înseamnă să-ți exprimi opinia. Nemulțumirile se discută în
+privat, printr-un ticket de reclamație, cu dovezi. Luăm măsuri de fiecare dată, indiferent de
+persoana reclamată.
 
 :::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar / Ban permanent
