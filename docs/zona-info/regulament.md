@@ -804,7 +804,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - Această faptă este considerată abuz și va fi sancționată drastic.
 
 ### 8.5 POLIȚIE
-- Poliția are dreptul să confiste itemele ilegale ale altor jucători în perimetrul unui airdrop **în orice moment**, indiferent de culoarea drop-ului (<span style="color: #FFD700;">**galben**</span> sau <span style="color: red;">**roșu**</span>).
+- Poliția are dreptul să confiște itemele ilegale ale altor jucători în perimetrul unui airdrop **în orice moment**, dar <span style="color: red;">DOAR</span> în cadrul airdrop-ului <span style="color: red;">**roșu**</span>.
 
 :::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
