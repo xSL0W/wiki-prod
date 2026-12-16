@@ -240,8 +240,8 @@ Confiscarea sau vânzarea forțată a afacerii / Interdicție de a solicita o no
 # 7. Rebelii
 
 ### 7.1 RAID-URI
-- Rebelii pot jefui **doar prin Raid-uri**, pe care le pornesc din **Tableta Rebelilor** (asemănătoare cu Tableta Sentinel).
-- Rebelii prinși jefuind în afara unui Raid primesc **CK** din prima.
+- Rebelii pot jefui **doar prin Raid-uri**, pe care le pornesc din **Tableta Rebelilor** (asemănătoare cu Tableta Sentinel), și pe **teritoriile pe care le țin** (vezi 7.6).
+- Rebelii prinși jefuind în afara unui Raid sau a teritoriilor lor primesc **CK** din prima.
 
 :::danger SANCȚIUNE
 CK
@@ -273,5 +273,13 @@ CK
 - Rebelii pot livra, crafta, planta etc. pe orice zonă rău famată, până la ora de jefuit din regulament.
 - Rebelii primesc o notificare când cineva intră pe zonele **NML**.
 
-### 7.6 RĂZBOI
-- Rebelii pot declara război pe zona **Sandy Shores**.
+### 7.6 RĂZBOI ȘI TERITORII
+- Șeful sau coliderul rebelilor declară război pe orice teritoriu care are stăpân.
+- Rebelii nu aduc aliat, nici când atacă, nici când se apără. Familia IC care se bate cu rebelii poate aduce o altă familie IC ca aliat, contra rebelilor.
+- Cine câștigă ține teritoriul. Un teritoriu apărat de rebeli e protejat doar **3 zile**, nu 5.
+- Rebelii primesc bonusul teritoriului, dar **nu iau taxă de protecție**.
+- Cât timp rebelii țin un teritoriu, în zona lui de Raid:
+  - rebelii pot fura direct de la oricine, cu **G - Fură**;
+  - membrii Sentinel și civilii pot fura direct de la rebeli;
+  - pe membrii Sentinel și pe civili îi pot fura doar rebelii.
+- Membrii Sentinel și rebelii care vin pe un teritoriu ținut de rebeli sunt **obligați** să poarte hainele grupării lor, ca să fie recunoscuți.
