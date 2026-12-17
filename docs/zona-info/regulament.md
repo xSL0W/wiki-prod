@@ -739,7 +739,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 organizației din care face parte deținutul transportat.
 - Acțiunea de salvare a deținutului/deținuților este permisă doar în cazul în care
 transportul implică liderul organizației sau un minim de 2 membri ai organizației.
-- Pentru transporturile cu minim **7 deținuți**, poliția poate organiza un **transport de maximă securitate**, folosind vehicule speciale și armament de calibru mare.
+- Poliția poate organiza transporturi de deținuți **indiferent de numărul acestora**. Dacă sunt transportați **minim 7 deținuți**, poliția poate alege să organizeze un **transport de maximă securitate**, în care sunt permise vehicule speciale și armament de calibru mare.
 
 :::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
