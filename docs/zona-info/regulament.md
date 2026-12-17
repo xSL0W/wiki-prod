@@ -637,7 +637,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - Este strict <span style="color: red;">INTERZIS</span> ca jucătorii să ia ostatici în cadrul jafurilor asupra autovehiculelor.
 - **Arme permise:**
   - **Jefuitori:** doar pistoale, cu excepția **Navy Revolver**, **Double Action Revolver** și **Marksman Pistol**, care sunt <span style="color: red;">INTERZISE</span>.
-  - **Poliție:** doar **Taser**, **AP Pistol**, **Pistol .50** și **Revolver**.
+  - **Poliție:** doar **Taser**, **Pistol**, **AP Pistol**, **Pistol .50** și **Revolver**.
 
 :::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
@@ -650,7 +650,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - Nu aveți voie să jefuiți un bancomat atât timp cât la bancomat se află alte persoane.
 - **Arme permise:**
   - **Jefuitori:** doar pistoale, cu excepția **Navy Revolver**, **Double Action Revolver** și **Marksman Pistol**, care sunt <span style="color: red;">INTERZISE</span>.
-  - **Poliție:** doar **Taser**, **AP Pistol**, **Pistol .50** și **Revolver**.
+  - **Poliție:** doar **Taser**, **Pistol**, **AP Pistol**, **Pistol .50** și **Revolver**.
 
 :::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
@@ -664,7 +664,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - Nu aveți voie să jefuiți magazinul de pe Cayo Perico.
 - **Arme permise:**
   - **Jefuitori:** doar pistoale, cu excepția **Navy Revolver**, **Double Action Revolver** și **Marksman Pistol**, care sunt <span style="color: red;">INTERZISE</span>.
-  - **Poliție:** doar **Taser**, **AP Pistol**, **Pistol .50** și **Revolver**.
+  - **Poliție:** doar **Taser**, **Pistol**, **AP Pistol**, **Pistol .50** și **Revolver**.
 
 :::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
@@ -676,7 +676,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - La un jaf asupra caselor normale pot participa cel mult **4 jefuitori**, iar poliția poate interveni cu minim **2** și maximum **4 polițiști**.
 - **Arme permise:**
   - **Jefuitori:** doar pistoale, cu excepția **Navy Revolver**, **Double Action Revolver** și **Marksman Pistol**, care sunt <span style="color: red;">INTERZISE</span>.
-  - **Poliție:** doar **Taser**, **AP Pistol**, **Pistol .50** și **Revolver**.
+  - **Poliție:** doar **Taser**, **Pistol**, **AP Pistol**, **Pistol .50** și **Revolver**.
 
 #### 3.2.5 JAF CASE DE LUX
 
