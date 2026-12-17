@@ -635,6 +635,9 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - Oricând este permis jaful asupra autovehiculelor aflate în aer liber în **orice zonă**, cu excepția safezone-urilor.
 - La un jaf asupra autovehiculelor pot participa cel mult **2 jefuitori**, iar poliția poate interveni cu maximum **2 polițiști**.
 - Este strict <span style="color: red;">INTERZIS</span> ca jucătorii să ia ostatici în cadrul jafurilor asupra autovehiculelor.
+- **Arme permise:**
+  - **Jefuitori:** doar pistoale, cu excepția **Navy Revolver**, **Double Action Revolver** și **Marksman Pistol**, care sunt <span style="color: red;">INTERZISE</span>.
+  - **Poliție:** doar **Taser**, **AP Pistol**, **Pistol .50** și **Revolver**.
 
 :::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
@@ -645,6 +648,9 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - Jaful asupra bancomatelor este permis doar după acumularea a **10 ore IC**.
 - La un jaf asupra bancomatelor pot participa cel mult **3 jefuitori**, iar poliția poate interveni cu minim **2** și maximum **3 polițiști**.
 - Nu aveți voie să jefuiți un bancomat atât timp cât la bancomat se află alte persoane.
+- **Arme permise:**
+  - **Jefuitori:** doar pistoale, cu excepția **Navy Revolver**, **Double Action Revolver** și **Marksman Pistol**, care sunt <span style="color: red;">INTERZISE</span>.
+  - **Poliție:** doar **Taser**, **AP Pistol**, **Pistol .50** și **Revolver**.
 
 :::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
@@ -656,6 +662,9 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - La un jaf asupra magazinelor pot participa cel mult **4 jefuitori**, iar poliția poate interveni cu minim **2** și maximum **4 polițiști**.
 - Nu aveți voie să jefuiți un magazin atât timp cât în magazin se află alte persoane.
 - Nu aveți voie să jefuiți magazinul de pe Cayo Perico.
+- **Arme permise:**
+  - **Jefuitori:** doar pistoale, cu excepția **Navy Revolver**, **Double Action Revolver** și **Marksman Pistol**, care sunt <span style="color: red;">INTERZISE</span>.
+  - **Poliție:** doar **Taser**, **AP Pistol**, **Pistol .50** și **Revolver**.
 
 :::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
@@ -665,11 +674,15 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 
 - Jaful asupra caselor normale este permis **doar după acumularea a minim 50 de ore IC**.
 - La un jaf asupra caselor normale pot participa cel mult **4 jefuitori**, iar poliția poate interveni cu minim **2** și maximum **4 polițiști**.
+- **Arme permise:**
+  - **Jefuitori:** doar pistoale, cu excepția **Navy Revolver**, **Double Action Revolver** și **Marksman Pistol**, care sunt <span style="color: red;">INTERZISE</span>.
+  - **Poliție:** doar **Taser**, **AP Pistol**, **Pistol .50** și **Revolver**.
 
 #### 3.2.5 JAF CASE DE LUX
 
 - Jaful asupra caselor de lux este permis **doar după acumularea a minim 100 de ore IC**.
 - La un jaf asupra caselor de lux pot participa minim **2** și cel mult **6 jefuitori**, iar poliția poate interveni cu minim **2** și maximum **6 polițiști**.
+- **Arme permise:** orice tip de armă, atât pentru jefuitori, cât și pentru poliție.
 
 #### 3.2.6 MISIUNI
 
@@ -678,6 +691,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - La misiuni pot participa minim **2** și cel mult **6 jefuitori**, iar poliția poate interveni cu minim **2** și maximum **6 polițiști**.
 - Regulile specifice fiecărei misiuni trebuie respectate conform instrucțiunilor din joc.
 - Este <span style="color: red;">INTERZIS</span> să interferați cu misiunile altor jucători fără un motiv IC bine întemeiat.
+- **Arme permise:** orice tip de armă, atât pentru jefuitori, cât și pentru poliție.
 
 #### 3.2.7 JAF MAGAZIN DE BIJUTERII
 
@@ -685,6 +699,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - La un jaf asupra magazinului de bijuterii pot participa minim **2** și cel mult **8 jefuitori**, iar poliția poate interveni cu minim **2** și maximum **10 polițiști**.
 - La acest jaf trebuie să luați minim **1** și maxim **2 ostatici**.
 - Valoarea maximă a bunurilor negociate este de **100.000€**.
+- **Arme permise:** orice tip de armă, atât pentru jefuitori, cât și pentru poliție.
 
 :::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
@@ -696,7 +711,9 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - La un jaf de bancă pot participa minim **15** și cel mult **20 de jefuitori**, iar poliția poate interveni cu minim **15** și maximum **20 de polițiști**.
 - Jaful de bancă poate fi început doar în intervalul orar **20:00 - 00:00**.
 - La acest jaf trebuie să luați minim **2** și maxim **4 ostatici**.
+  - **Excepție:** la **Banca Sandy** și **Banca Highway** puteți da jaful și **fără ostatici**.
 - Valoarea maximă a bunurilor negociate este de **1.000.000€**.
+- **Arme permise:** orice tip de armă, atât pentru jefuitori, cât și pentru poliție.
 
 :::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
@@ -722,6 +739,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 organizației din care face parte deținutul transportat.
 - Acțiunea de salvare a deținutului/deținuților este permisă doar în cazul în care
 transportul implică liderul organizației sau un minim de 2 membri ai organizației.
+- Pentru transporturile cu minim **7 deținuți**, poliția poate organiza un **transport de maximă securitate**, folosind vehicule speciale și armament de calibru mare.
 
 :::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar

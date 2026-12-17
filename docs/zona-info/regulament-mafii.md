@@ -250,6 +250,7 @@ CK
 ### 7.2 DESFĂȘURAREA RAID-ULUI
 - Un Raid durează **30 de minute**.
 - La Raid, rebelii sunt **obligați** să poarte hainele specifice grupării lor.
+- La Raid, atât rebelii, cât și familiile Sentinel sunt **obligați** să folosească doar vehicule în **culoarea specifică** grupării lor.
 - Dacă rebelii rămân în Los Santos sau pe Cayo Perico peste cele 30 de minute, **toți membrii Sentinel** îi văd pe hartă.
 - Când un Raid este activ, toate familiile Sentinel sunt **obligate** să colaboreze ca să-i prindă pe rebeli.
 - Cât ține Raid-ul, oricine poate fura direct pe teritoriul respectiv, cu **G - Fură**.
