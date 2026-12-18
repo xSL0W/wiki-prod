@@ -209,7 +209,7 @@ outline: false
 <h3 class="smr-h3">Ce verifica jocul cand esti angajat</h3>
 <ul class="smr-list">
 <li>Daca ai peste <b>25 de caziere in ultimele 3 luni</b>, nu poti fi angajat. Se numara si cazierele platite sau sterse.</li>
-<li>Daca ai plecat de curand dintr-o factiune sau din politie, astepti <b>7 zile</b> (daca ai stat acolo cel putin 30 de zile) sau <b>14 zile</b>.</li>
+<li>Daca ai plecat de curand dintr-o factiune sau din politie, astepti cateva zile pana te poate angaja cineva (vezi <a href="/zona-info/regulament#_1-30-factiuni-—-cooldown-si-cerinte-de-angajare">regulamentul, 1.30</a>).</li>
 <li>Cat timp esti in politie, nu poti intra in SMIR.</li>
 <li>Conducerea tine o lista neagra: cine e pe ea nu poate fi angajat.</li>
 </ul>
