@@ -269,18 +269,20 @@ description: Evenimentul de Craciun de pe EliteGamers RP. Colinde, cadouri pierd
 <h3 class="xms-h3">Cand vine</h3>
 <p>In fiecare zi, la ora fixa:</p>
 <ul class="xms-hours"><li>16:00</li><li>17:00</li><li>18:00</li><li>19:00</li><li>20:00</li><li>21:00</li><li>22:00</li><li>23:00</li></ul>
-<p class="mute">In chat scrie din ce cartier pleaca. Sta 2 minute pe loc, apoi porneste.</p>
+<p class="mute">In chat scrie din ce cartier pleaca. Caravana apare cand ajunge primul jucator acolo, sta 2 minute pe loc, apoi porneste. Daca in 20 de minute nu vine nimeni, cursa nu se mai face.</p>
 </div>
 <ol class="xms-steps">
 <li>Cauta pe harta <b>cercul verde</b>. Se misca odata cu camionul.</li>
 <li>Mergi pe jos in spatele remorcii. Camionul merge incet, cu 10 km/h.</li>
-<li>Apasa <kbd>E</kbd> langa un cadou ca sa-l ridici. Din masina nu poti.</li>
+<li>Apasa <kbd>E</kbd> langa un cadou si asteapta 10 secunde. Din masina nu poti.</li>
 <li>La sfarsit, <b>primii 5</b> jucatori cu cele mai multe cadouri ridicate primesc cate un Glob.</li>
 </ol>
 </div>
 <ul class="xms-facts" style="margin-top:1.1rem">
 <li>O cursa are <b>5 opriri</b> si lasa <b>400 de cadouri</b>: cate 80 pana la fiecare oprire.</li>
 <li>Un cadou sta pe jos 2 minute. Dupa aceea dispare.</li>
+<li>Cat timp ridica cineva un cadou, alt jucator nu il poate lua.</li>
+<li>Cadourile ramase pe drum se impart la sfarsit in parti egale intre jucatorii care au ridicat macar unul si sunt la cel mult 100 m de camion.</li>
 <li>Traseul se alege la intamplare dintre cele 8 de mai jos. Numarul arata de unde pleaca.</li>
 </ul>
 <div class="xms-map">
@@ -410,6 +412,7 @@ description: Evenimentul de Craciun de pe EliteGamers RP. Colinde, cadouri pierd
 <li>Le primesti si daca esti politist, si daca esti medic SMIR.</li>
 <li>Ora se numara doar cat esti in serviciu si joci. Daca esti AFK sau dormi, nu se numara.</li>
 <li>Cadourile de la caravana le poti ridica doar cand nu esti in serviciu si au trecut cel putin 20 de minute de cand ai iesit.</li>
+<li>Cat esti in serviciu nu poti ridica nici cadourile pierdute.</li>
 <li>Cand iesi din serviciu poti colinda si poti cauta cadourile pierdute, ca orice jucator.</li>
 </ul>
 <h2 class="xms-h2" id="laponia">Laponia</h2>
