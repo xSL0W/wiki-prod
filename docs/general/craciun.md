@@ -274,7 +274,7 @@ description: Evenimentul de Craciun de pe EliteGamers RP. Colinde, cadouri pierd
 <ol class="xms-steps">
 <li>Cauta pe harta <b>cercul verde</b>. Se misca odata cu camionul.</li>
 <li>Mergi pe jos in spatele remorcii. Camionul merge incet, cu 10 km/h.</li>
-<li>Apasa <kbd>E</kbd> langa un cadou si asteapta 10 secunde. Din masina nu poti.</li>
+<li>Apasa <kbd>E</kbd> langa un cadou si asteapta 5 secunde. Din masina nu poti.</li>
 <li>La sfarsit, <b>primii 5</b> jucatori cu cele mai multe cadouri ridicate primesc cate un Glob.</li>
 </ol>
 </div>
