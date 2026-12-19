@@ -145,6 +145,15 @@ description: Evenimentul de Craciun de pe EliteGamers RP. Colinde, cadouri pierd
 .xms-world img { width: 100%; filter: saturate(0.8) brightness(0.8); }
 .xms-world .here { position: absolute; left: 17%; top: 10.8%; transform: translate(-50%, -50%); width: 2.6rem; height: 2.6rem; border-radius: 50%; border: 3px solid var(--gold); box-shadow: 0 0 0 4px rgba(232, 181, 74, 0.25), 0 0 18px rgba(232, 181, 74, 0.8); }
 .xms-world .lbl { position: absolute; left: 27%; top: 8.4%; padding: 0.1rem 0.6rem; border-radius: 999px; background: var(--gold); color: #2a1a05; font-weight: 800; font-size: 0.85rem; }
+.xms-ferry { position: relative; margin: 1.2rem 0 0; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); }
+.xms-ferry > img { width: 100%; filter: saturate(0.85) brightness(0.85); }
+.xms-ferry > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.xms-ferry > svg path { fill: none; stroke: var(--cream); stroke-width: 0.6; stroke-dasharray: 1.6 1.4; stroke-linecap: round; }
+.xms-ferry .dock, .xms-ferry .mos { position: absolute; transform: translate(-50%, -50%); width: 2rem; height: 2rem; border-radius: 50%; display: grid; place-items: center; border: 2px solid #0b1220; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.7); }
+.xms-ferry .dock { background: #4ea3ff; color: #06203f; }
+.xms-ferry .mos { background: var(--gold); color: #2a1a05; }
+.xms-ferry .dock svg, .xms-ferry .mos svg { width: 1.2rem; height: 1.2rem; }
+.xms-ferry .tag { position: absolute; transform: translate(-50%, 0); padding: 0.1rem 0.6rem; border-radius: 999px; background: rgba(11, 18, 32, 0.88); border: 1px solid var(--line); color: var(--cream); font-weight: 700; font-size: 0.82rem; white-space: nowrap; }
 /* the market stall: a striped awning over the price shelves */
 .xms-stall { margin-top: 1.4rem; border-radius: 20px; overflow: hidden; border: 1px solid #5a3a26; background: var(--wood); }
 .xms-awning { height: 58px; background: repeating-linear-gradient(90deg, var(--red) 0 44px, var(--cream) 44px 88px);
@@ -219,7 +228,7 @@ description: Evenimentul de Craciun de pe EliteGamers RP. Colinde, cadouri pierd
 <h2 class="xms-h2" id="pe-scurt">Cum merge</h2>
 <ol class="xms-how">
 <li><h3 class="xms-h3">Aduni cadouri si globuri</h3><p>Colinzi, cauti cadourile pierdute, te tii dupa caravana sau doar joci 30 de minute pe zi.</p></li>
-<li><h3 class="xms-h3">Mergi la Mos Craciun</h3><p>Il gasesti in Laponia, insula din nord-vestul hartii.</p></li>
+<li><h3 class="xms-h3">Mergi la Mos Craciun</h3><p>Il gasesti in Laponia, insula din nord-vestul hartii. Ajungi cu feribotul.</p></li>
 <li><h3 class="xms-h3">Iti alegi premiul</h3><p>Cu cadourile cumperi din targ. Cu un glob invarti tombola.</p></li>
 </ol>
 <h2 class="xms-h2" id="moneda">Cadouri si Globuri</h2>
@@ -408,11 +417,36 @@ description: Evenimentul de Craciun de pe EliteGamers RP. Colinde, cadouri pierd
 <div class="xms-where">
 <div class="xms-world"><img src="/craciun/harta.webp" alt="Harta: Laponia este insula mica din nord-vest" width="900" height="1350" loading="lazy"><span class="here"></span><span class="lbl">Laponia</span></div>
 <ol class="xms-steps">
-<li>Laponia e insula mica din <b>nord-vestul hartii</b>, la vest de Paleto Bay.</li>
+<li>Laponia e insula mica din <b>nord-vestul hartii</b>, la vest de Paleto Bay. Ajungi acolo <a href="#feribot">cu feribotul</a>.</li>
 <li>Pe harta, Mos Craciun are un <b>trofeu galben</b>: «Eveniment de Craciun».</li>
 <li>Mergi la el si apasa <kbd>E</kbd>.</li>
 <li>Alege <b>Magazin</b> pentru targ sau <b>Tombola</b>.</li>
 </ol>
+</div>
+<h3 class="xms-h3" id="feribot" style="margin-top:2rem">Cum ajungi: cu feribotul</h3>
+<p class="xms-note"><b>In Laponia ajungi cu feribotul.</b> Traversarea este gratuita si dureaza 15 secunde.</p>
+<div class="xms-ferry">
+<img src="/craciun/harta-feribot.webp" alt="Harta coastei de nord-vest: debarcaderul de pe continent, debarcaderul de pe insula si Mos Craciun, cu traseul feribotului intre ele" width="1092" height="1092" loading="lazy">
+<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M70.4 87 Q48 62 37.7 21.4"/></svg>
+<span class="dock" style="left:70.4%;top:87%"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 6h12v9.96L12 18l-6-2.04zm3-2V1h6v3zM3.94 19H4c1.6 0 3.02-.88 4-2c.98 1.12 2.4 2 4 2s3.02-.88 4-2c.98 1.12 2.4 2 4 2h.05l1.9-6.68c.11-.37.04-1.06-.66-1.28L20 10.62V6c0-1.1-.9-2-2-2h-3v2h3v3.97L12 8L6 9.97V6h3V4H6c-1.1 0-2 .9-2 2v4.62l-1.29.42c-.63.19-.81.84-.66 1.28zM20 21c-1.39 0-2.78-.47-4-1.32c-2.44 1.71-5.56 1.71-8 0C6.78 20.53 5.39 21 4 21H2v2h2c1.38 0 2.74-.35 4-.99c2.52 1.29 5.48 1.29 8 0c1.26.65 2.62.99 4 .99h2v-2z"/></svg></span>
+<span class="tag" style="left:70.4%;top:91.5%">Feribot: continent</span>
+<span class="dock" style="left:37.7%;top:21.4%"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 6h12v9.96L12 18l-6-2.04zm3-2V1h6v3zM3.94 19H4c1.6 0 3.02-.88 4-2c.98 1.12 2.4 2 4 2s3.02-.88 4-2c.98 1.12 2.4 2 4 2h.05l1.9-6.68c.11-.37.04-1.06-.66-1.28L20 10.62V6c0-1.1-.9-2-2-2h-3v2h3v3.97L12 8L6 9.97V6h3V4H6c-1.1 0-2 .9-2 2v4.62l-1.29.42c-.63.19-.81.84-.66 1.28zM20 21c-1.39 0-2.78-.47-4-1.32c-2.44 1.71-5.56 1.71-8 0C6.78 20.53 5.39 21 4 21H2v2h2c1.38 0 2.74-.35 4-.99c2.52 1.29 5.48 1.29 8 0c1.26.65 2.62.99 4 .99h2v-2z"/></svg></span>
+<span class="tag" style="left:47%;top:24.5%">Feribot: insula</span>
+<span class="mos" style="left:28.9%;top:17%"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18 2c-.9 0-2 1-2 2H8c0-1-1.1-2-2-2H2v9c0 1 1 2 2 2h2.2c.4 2 1.7 3.700 3.800 4v2.080C8 19.540 8 22 8 22h8s0-2.460-2-2.920V17c2.100-.300 3.400-2 3.800-4H20c1 0 2-1 2-2V2zM6 11H4V4h2zm14 0h-2V4h2z"/></svg></span>
+<span class="tag" style="left:20%;top:9.5%">Mos Craciun</span>
+</div>
+<div class="xms-row" style="align-items:start">
+<ol class="xms-steps">
+<li>Mergi la <b>debarcaderul de pe continent</b>, pe coasta de la nord de padurea Paleto. Pe harta are o barca albastra: «Feribot».</li>
+<li>Intra pe jos in cercul rosu de la debarcader si apasa <kbd>E</kbd>.</li>
+<li>Alege <b>Debarcader pe insula</b>. Dupa 15 secunde esti in Laponia.</li>
+<li>La intoarcere faci la fel din debarcaderul de pe insula si alegi <b>Debarcader pe continent</b>.</li>
+</ol>
+<ul class="xms-facts">
+<li>Feribotul te duce doar pe tine, fara masina.</li>
+<li>Langa fiecare debarcader este un garaj personal de vehicule.</li>
+<li>Nu poti lua feribotul cat esti mort, incatusat sau inchis.</li>
+</ul>
 </div>
 <h2 class="xms-h2" id="targ">Targul de Craciun</h2>
 <p class="xms-sub">La targ platesti cu Cadouri de Craciun. Premiile pe care nu ti le permiti inca apar estompate.</p>
