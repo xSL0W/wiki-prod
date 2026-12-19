@@ -266,6 +266,7 @@ CK
   - **Rob & Kill** - jefuirea și omorârea lor
   - **Drop & Kill** - eliminarea lor fără avertisment
   - **Kill & Rob** - omorârea și apoi jefuirea lor
+- Rebelii <span style="color: red;">NU</span> au voie să tragă fără motiv în ceilalți civili, doar să îi jefuiască.
 
 ### 7.4 BAZA REBELILOR
 - Rebelii <span style="color: red;">NU</span> pot fi atacați la ei acasă fără un roleplay aprobat de **Sindicat**.
