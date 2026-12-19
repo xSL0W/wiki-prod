@@ -283,6 +283,7 @@ description: Evenimentul de Craciun de pe EliteGamers RP. Colinde, cadouri pierd
 <li>Un cadou sta pe jos 2 minute. Dupa aceea dispare.</li>
 <li>Cat timp ridica cineva un cadou, alt jucator nu il poate lua.</li>
 <li>Cadourile ramase pe drum se impart la sfarsit in parti egale intre jucatorii care au ridicat macar unul si sunt la cel mult 100 m de camion.</li>
+<li>La ultima oprire caravana sta 90 de secunde, ca sa ai timp sa ajungi langa ea.</li>
 <li>Traseul se alege la intamplare dintre cele 8 de mai jos. Numarul arata de unde pleaca.</li>
 </ul>
 <div class="xms-map">
