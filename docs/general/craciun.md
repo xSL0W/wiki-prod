@@ -409,7 +409,8 @@ description: Evenimentul de Craciun de pe EliteGamers RP. Colinde, cadouri pierd
 <ul class="xms-facts" style="margin-top:1.1rem">
 <li>Le primesti si daca esti politist, si daca esti medic SMIR.</li>
 <li>Ora se numara doar cat esti in serviciu si joci. Daca esti AFK sau dormi, nu se numara.</li>
-<li>Cand iesi din serviciu poti face si celelalte activitati, ca orice jucator.</li>
+<li>De la caravana nu poti ridica cadouri deloc, nici in afara serviciului.</li>
+<li>Cand iesi din serviciu poti colinda si poti cauta cadourile pierdute, ca orice jucator.</li>
 </ul>
 <h2 class="xms-h2" id="laponia">Laponia</h2>
 <p class="xms-sub">Oraselul lui Mos Craciun. Aici iti schimbi cadourile si globurile pe premii.</p>
