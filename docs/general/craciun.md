@@ -279,7 +279,7 @@ description: Evenimentul de Craciun de pe EliteGamers RP. Colinde, cadouri pierd
 </ol>
 </div>
 <ul class="xms-facts" style="margin-top:1.1rem">
-<li>O cursa are <b>5 opriri</b> si lasa <b>200 de cadouri</b>: cate 40 pana la fiecare oprire.</li>
+<li>O cursa are <b>5 opriri</b> si lasa <b>400 de cadouri</b>: cate 80 pana la fiecare oprire.</li>
 <li>Un cadou sta pe jos 2 minute. Dupa aceea dispare.</li>
 <li>Traseul se alege la intamplare dintre cele 8 de mai jos. Numarul arata de unde pleaca.</li>
 </ul>
@@ -409,7 +409,7 @@ description: Evenimentul de Craciun de pe EliteGamers RP. Colinde, cadouri pierd
 <ul class="xms-facts" style="margin-top:1.1rem">
 <li>Le primesti si daca esti politist, si daca esti medic SMIR.</li>
 <li>Ora se numara doar cat esti in serviciu si joci. Daca esti AFK sau dormi, nu se numara.</li>
-<li>De la caravana nu poti ridica cadouri deloc, nici in afara serviciului.</li>
+<li>Cadourile de la caravana le poti ridica doar cand nu esti in serviciu si au trecut cel putin 20 de minute de cand ai iesit.</li>
 <li>Cand iesi din serviciu poti colinda si poti cauta cadourile pierdute, ca orice jucator.</li>
 </ul>
 <h2 class="xms-h2" id="laponia">Laponia</h2>
