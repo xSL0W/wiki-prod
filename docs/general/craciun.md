@@ -249,7 +249,7 @@ description: Evenimentul de Craciun de pe EliteGamers RP. Colinde, cadouri pierd
 <tbody>
 <tr><td><a href="#premiul-zilei">Premiul zilei</a><small>30 de minute jucate</small></td><td>5 pe zi</td><td>cate 1 pe 25 decembrie si pe 1 ianuarie<small>in locul cadourilor din ziua aceea</small></td></tr>
 <tr><td><a href="#caravana">Caravana de Craciun</a><small>de 8 ori pe zi</small></td><td>1 pentru fiecare cadou ridicat</td><td>1 pentru primii 5 jucatori ai fiecarei curse</td></tr>
-<tr><td><a href="#colindat">Colindat</a><small>in echipa de 2-6 jucatori</small></td><td>5 pentru fiecare colind</td><td>1 la fiecare 20 de colinde</td></tr>
+<tr><td><a href="#colindat">Colindat</a><small>in echipa de 2-10 jucatori</small></td><td>5 pentru fiecare colind</td><td>1 la fiecare 20 de colinde</td></tr>
 <tr><td><a href="#cadouri-pierdute">Cadourile pierdute</a><small>500 ascunse pe harta</small></td><td>1 pentru fiecare cadou gasit</td><td>1 la fiecare 100 de cadouri gasite</td></tr>
 <tr><td><a href="#in-serviciu">Politie si SMIR</a><small>in serviciu</small></td><td>32 pe ora</td><td>1 la fiecare 3 ore</td></tr>
 </tbody>
@@ -359,12 +359,12 @@ description: Evenimentul de Craciun de pe EliteGamers RP. Colinde, cadouri pierd
 </ul>
 <h2 class="xms-h2" id="colindat">Colindat</h2>
 <p class="xms-sub">Iti strangi echipa, mergeti la o casa si cantati un colind. Fiecare are rolul lui si isi canta partea.</p>
-<p class="xms-note"><b>La un colind canta intre 2 si 6 jucatori.</b> Singur nu poti incepe colindul. Daca sunteti mai multi de 6 la usa, canta doar 6.</p>
+<p class="xms-note"><b>La un colind canta intre 2 si 10 jucatori.</b> Singur nu poti incepe colindul. Daca sunteti mai multi de 10 la usa, canta doar 10.</p>
 <figure class="xms-shot xms-wide"><img src="/craciun/colinde.webp" alt="Veranda unei case impodobite de Craciun, cu o chitara si un pupitru in fata usii" width="1600" height="900" loading="lazy"></figure>
 <div class="xms-row" style="align-items:start">
 <ol class="xms-steps">
 <li>Scrie <code>/quest</code> si alege <b>Colindat</b>.</li>
-<li>Deschide din nou <code>/quest</code> si deschide <b>Echipa de colindatori</b>. Aveti nevoie de <b>2 pana la 6</b> jucatori.</li>
+<li>Deschide din nou <code>/quest</code> si deschide <b>Echipa de colindatori</b>. Aveti nevoie de <b>2 pana la 10</b> jucatori.</li>
 <li>Tot din <code>/quest</code>, la <b>Rolurile colindatorilor</b>, alege rolul fiecaruia.</li>
 <li>Mergeti la casa marcata pe harta. Aveti si traseu pe GPS.</li>
 <li>Stati toti langa usa si apasati <kbd>E</kbd> pe <b>Incepe colindul</b>.</li>
