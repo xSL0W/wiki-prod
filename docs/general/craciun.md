@@ -371,7 +371,7 @@ description: Evenimentul de Craciun de pe EliteGamers RP. Colinde, cadouri pierd
 <li>Cantati colindul pana la capat.</li>
 </ol>
 <ul class="xms-facts">
-<li>Cine ia cel putin <b>50%</b> la colind primeste <b>5 Cadouri</b>.</li>
+<li>Cine ia cel putin <b>40%</b> la colind primeste <b>5 Cadouri</b>.</li>
 <li>La fiecare <b>20 de colinde</b> primesti un <b>Glob</b>.</li>
 <li>Echipa are nevoie de cel putin <b>3 roluri diferite</b>. Daca sunteti doar doi, ajung 2 roluri.</li>
 <li>Rolurile alese raman si la urmatoarele colinde. Cine nu are rol ales primeste la usa unul pe care nu-l are nimeni.</li>
@@ -543,7 +543,7 @@ description: Evenimentul de Craciun de pe EliteGamers RP. Colinde, cadouri pierd
 <h2 class="xms-h2" id="intrebari">Intrebari</h2>
 <div class="xms-faq">
 <details><summary>Pot face mai multe activitati in aceeasi zi?</summary><p>Da. Premiul zilei si caravana se aduna cu restul. Dintre colindat si cadourile pierdute poti avea pornit unul singur, dar il schimbi din /quest de cate ori vrei.</p></details>
-<details><summary>Nu am primit cadourile. De ce?</summary><p>Cel mai des, nu aveai loc in inventar. Cadourile nu cantaresc nimic, dar le trebuie un loc liber. La colindat trebuie sa iei si cel putin 50%.</p></details>
+<details><summary>Nu am primit cadourile. De ce?</summary><p>Cel mai des, nu aveai loc in inventar. Cadourile nu cantaresc nimic, dar le trebuie un loc liber. La colindat trebuie sa iei si cel putin 40%.</p></details>
 <details><summary>Pot colinda singur?</summary><p>Nu. La usa trebuie sa fiti cel putin doi din aceeasi echipa.</p></details>
 <details><summary>Ce fac cu cadourile daca nu vreau nimic de la targ?</summary><p>Le poti vinde altor jucatori in Piata sau le poti schimba la targ pe bani.</p></details>
 </div>
