@@ -301,12 +301,12 @@ description: Evenimentul de Craciun de pe EliteGamers RP. Colinde, cadouri pierd
 <circle cx="151" cy="1800" r="20" fill="#fbbf24"/>
 <circle cx="-30" cy="1360" r="20" fill="#fbbf24"/>
 <circle cx="-384" cy="1682" r="20" fill="#fbbf24"/>
-<polyline points="-963,1240 -1010,1110 -1159,948 -1139,803 -1457,968 -1161,1481" stroke="#34d399"/>
-<circle cx="-1010" cy="1110" r="20" fill="#34d399"/>
-<circle cx="-1159" cy="948" r="20" fill="#34d399"/>
-<circle cx="-1139" cy="803" r="20" fill="#34d399"/>
-<circle cx="-1457" cy="968" r="20" fill="#34d399"/>
-<circle cx="-1161" cy="1481" r="20" fill="#34d399"/>
+<polyline points="-1501,723 -786,1089 -1119,1305 -1278,943 -1631,596 -1405,413" stroke="#34d399"/>
+<circle cx="-786" cy="1089" r="20" fill="#34d399"/>
+<circle cx="-1119" cy="1305" r="20" fill="#34d399"/>
+<circle cx="-1278" cy="943" r="20" fill="#34d399"/>
+<circle cx="-1631" cy="596" r="20" fill="#34d399"/>
+<circle cx="-1405" cy="413" r="20" fill="#34d399"/>
 <polyline points="-533,1116 -609,834 -190,929 -217,521 -111,224 -356,199" stroke="#60a5fa"/>
 <circle cx="-609" cy="834" r="20" fill="#60a5fa"/>
 <circle cx="-190" cy="929" r="20" fill="#60a5fa"/>
@@ -340,7 +340,7 @@ description: Evenimentul de Craciun de pe EliteGamers RP. Colinde, cadouri pierd
 </svg>
 <span class="xms-pin" style="left:76.97%;top:74.03%;background:#f87171">1</span>
 <span class="xms-pin" style="left:52.69%;top:73.69%;background:#fbbf24">2</span>
-<span class="xms-pin" style="left:29.93%;top:63.46%;background:#34d399">3</span>
+<span class="xms-pin" style="left:15.77%;top:45.63%;background:#34d399">3</span>
 <span class="xms-pin" style="left:41.23%;top:59.18%;background:#60a5fa">4</span>
 <span class="xms-pin" style="left:80.22%;top:55.20%;background:#f472b6">5</span>
 <span class="xms-pin" style="left:80.11%;top:40.55%;background:#a78bfa">6</span>
@@ -350,7 +350,7 @@ description: Evenimentul de Craciun de pe EliteGamers RP. Colinde, cadouri pierd
 <ul class="xms-legend">
 <li><span class="n" style="background:#f87171">1</span><span><b>La Mesa</b> → Cypress Flats, Rancho, Davis</span></li>
 <li><span class="n" style="background:#fbbf24">2</span><span><b>Senora Fwy</b> → Chamberlain Hills, Davis, Strawberry, La Puerta</span></li>
-<li><span class="n" style="background:#34d399">3</span><span><b>La Puerta</b> → Vespucci Canals, Del Perro Beach, Vespucci Beach</span></li>
+<li><span class="n" style="background:#34d399">3</span><span><b>Del Perro</b> → Vespucci Canals, Del Perro</span></li>
 <li><span class="n" style="background:#60a5fa">4</span><span><b>Little Seoul</b> → Little Seoul, Pillbox Hill, Downtown, Burton</span></li>
 <li><span class="n" style="background:#f472b6">5</span><span><b>Murrieta Heights</b> → Murrieta Heights, Mirror Park, East Vinewood</span></li>
 <li><span class="n" style="background:#a78bfa">6</span><span><b>Mirror Park</b> → La Mesa, Pillbox Hill, Strawberry, Davis</span></li>
