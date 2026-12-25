@@ -601,7 +601,7 @@ efectua streaming pe serverul Elitegamers.
 - Membrii mafiei pot jefui oameni pe insula Cayo Perico, indiferent de oră, doar în cazul în care aceștia nu au plătit taxa impusă sau au fost prinși jefuind.
 - Pe insula Cayo Perico **nu se aplică regulile Rob&Kill și Drop&Kill în intervalul orar destinat jafurilor**. Membrii mafiei sunt exceptați de la această regulă în cazul conflictelor cu alte ganguri/mafii/poliție.
 - Este permisă uciderea persoanelor (PK) doar în interiorul zonelor roșii și doar în cadrul unor situații roleplay bine definite care justifică uciderea altui jucător. În cazul anumitor contexte roleplay în care îți este amenințată viața, a urmăririlor cu poliția, a conflictelor armate între diferite grupuri, este permisă deschiderea focului și în zone limitrofe din Los Santos, altele decât zonele roșii, dacă acțiunea roleplay a început în zonă roșie, dacă există o aprobare OOC din partea unui SuperMod+ sau IC din partea Sindicatului (doar în cazul mafiilor).
-- Odată ce a fost inițiat un conflict armat (<span style="color: red;">zonă roșie</span>, NML) și unul dintre combatanți fuge din zona conflictului, acesta poate fi urmărit și răpit din orice zonă, dar nu poate fi ucis decât în afara safezone-urilor. Valabil doar pentru familiile înregistrate în sistemul **Sentinel**.
+- Odată ce a fost inițiat un conflict armat într-o <span style="color: red;">zonă roșie</span>, în NML, în perimetrul unui airdrop (indiferent de culoare) sau într-o zonă de raid, iar unul dintre combatanți fuge din zona conflictului, acesta poate fi urmărit și răpit din orice zonă, dar poate fi ucis doar în afara safezone-urilor și a zonelor publice. Regula se aplică tuturor jucătorilor, indiferent dacă fac parte sau nu dintr-o familie.
 
 :::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
@@ -725,7 +725,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - Este <span style="color: red;">interzis</span> să răpiți persoane la locațiile joburilor/activităților legale/ilegale.
 - Este permis să luați ostatic un civil/polițist/medic doar dacă asta vă oferă o ultimă cale de scăpare sau dacă negocierile au eșuat. Ca civil, în cadrul acestor acțiuni, puteți răpi/ține ostatic o persoană **maxim 30 minute**.
 - Este strict <span style="color: red;">INTERZIS</span> să răpiți/luați ostatic o persoană și apoi să o omorâți (această regulă nu se aplică în cazul mafiei).
-- Nu aveți voie să răpiți jucătorii din zonele publice (cu excepția mafiei în cadrul unor roleplay-uri complexe).
+- Nu aveți voie să răpiți jucătorii din zonele publice (cu excepția mafiei în cadrul unor roleplay-uri complexe sau a urmăririi unui combatant fugit dintr-un conflict armat, conform punctului **3.1**).
 - Nu aveți voie să răpiți persoanele care practică un **job legal, polițiști sau cadre medicale aflate on-duty** (cu excepția mafiei în cadrul unor roleplay-uri complexe).
 - Nu aveți voie să răpiți o persoană în scopul obținerii de recompense financiare ulterioare sau de altă natură de la poliție sau alte structuri guvernamentale.
 - Membrii mafiei pot sechestra/răpi o persoană și o pot ține ostatic între minim 1 oră (fără aprobare) și maxim 3 ore (cu aprobarea celui sechestrat) cu un scenariu roleplay bine întemeiat care să justifice sechestrarea. În cazul în care se dorește sechestrarea pe o perioadă mai lungă este nevoie de aprobarea OOC a unui Administrator+ sau IC a sindicatului.
@@ -820,7 +820,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 - În perimetrul unui drop de culoare <span style="color: red;">**roșie**</span> este permisă jefuirea altor jucători, indiferent de zona în care a aterizat drop-ul.
 
 ### 8.3 PERIMETRUL DE LUPTĂ
-- Confruntările sunt permise <span style="color: red;">EXCLUSIV</span> în interiorul perimetrului drop-ului. Este <span style="color: red;">INTERZIS</span> să vă luptați în afara acestuia.
+- Confruntările sunt permise <span style="color: red;">EXCLUSIV</span> în interiorul perimetrului drop-ului. Este <span style="color: red;">INTERZIS</span> să vă luptați în afara acestuia, cu excepția urmăririi unui combatant care a fugit din perimetru, conform punctului **3.1**.
 - Tragerea în perimetrul drop-ului este permisă **imediat după primirea SMS-ului** care anunță airdrop-ul, chiar dacă drop-ul **nu a aterizat încă**.
 
 ### 8.4 DISCONNECT CU ITEME DIN DROP
