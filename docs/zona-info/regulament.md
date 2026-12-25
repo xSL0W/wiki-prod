@@ -369,8 +369,8 @@ Amendă / Sechestru IC de sindicat / Avertismente firmă
 Facțiunile fac parte dintr-un **sistem comun de cooldown**, aplicat automat de server.
 
 **Cooldown la schimbarea grupării:**
-- Ai stat **30 de zile sau mai mult** în gruparea anterioară → cooldown de **7 zile**
-- Ai stat **sub 30 de zile** → cooldown de **14 zile**
+- Ai stat **60 de zile sau mai mult** în gruparea anterioară → cooldown de **7 zile**
+- Ai stat **sub 60 de zile** → cooldown de **14 zile**
 - Regulile se aplică indiferent dacă ți-ai dat demisia sau ai fost concediat
 - Nu poți fi simultan membru într-o facțiune și angajat la Poliție — trebuie să părăsești gruparea actuală înainte de a te alătura alteia
 
