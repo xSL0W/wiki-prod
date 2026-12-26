@@ -201,7 +201,7 @@ outline: false
 <h2 class="smr-h2" id="cum-intri">Cum intri in SMIR</h2>
 <p class="smr-sub">SMIR este o factiune. Nu te angajezi singur: treci de interviu si te angajeaza conducerea, in joc, fata in fata.</p>
 <ol class="smr-road">
-<li><h3 class="smr-h3">Pregateste-te</h3><p>Ai minim 14 ani, stii regulile de roleplay si regulamentul SMIR. Ai cazierul curat, esti calm si lucrezi bine in echipa.</p></li>
+<li><h3 class="smr-h3">Pregateste-te</h3><p>Ai minim 16 ani si minim 50 de ore jucate, stii regulile de roleplay si regulamentul SMIR. Ai cazierul curat, esti calm si lucrezi bine in echipa.</p></li>
 <li><h3 class="smr-h3">Interviul</h3><p>Conducerea spitalului te testeaza la interviu. Vino pregatit: prima impresie conteaza.</p></li>
 <li><h3 class="smr-h3">Angajarea</h3><p>Managerul sau Directorul te angajeaza din biroul sefului de la spitalul Pillbox, cu tine langa el (cel mult 10 m). Incepi ca <b>Debutant</b>.</p></li>
 </ol>

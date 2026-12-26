@@ -216,7 +216,7 @@ outline: false
 <h2 class="pol-h2" id="cum-intri">Cum intri in politie</h2>
 <p class="pol-sub">Politia nu are angajare la ghiseu. Treci printr-un interviu si te angajeaza conducerea, in joc, fata in fata.</p>
 <ol class="pol-road">
-<li><h3 class="pol-h3">Pregateste-te</h3><p>Ai minim 17 ani, stii regulile de roleplay si regulamentul politiei. Ai cazierul curat, iti asumi greselile si stii sa lucrezi in echipa.</p></li>
+<li><h3 class="pol-h3">Pregateste-te</h3><p>Ai minim 17 ani si minim 100 de ore jucate, stii regulile de roleplay si regulamentul politiei. Ai cazierul curat, iti asumi greselile si stii sa lucrezi in echipa.</p></li>
 <li><h3 class="pol-h3">Interviul</h3><p>Conducerea te testeaza la interviu. Prima impresie conteaza: vino pregatit si calm, ca la un post adevarat.</p></li>
 <li><h3 class="pol-h3">Angajarea</h3><p>Chestorul General te angajeaza de la computerul din sediu, cu tine langa el (cel mult 10 m). Incepi ca <b>Cadet</b>.</p></li>
 </ol>

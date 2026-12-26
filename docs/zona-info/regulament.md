@@ -519,7 +519,7 @@ incidentului, altfel nu vor mai fi luate în considerare.
 
 #### 2.9.1 ÎNREGISTRAREA CONFLICTELOR
 - La orice conflict armat aveți obligația să dețineți o înregistrare video-audio de minim **720p/30fps**. Este o regulă extrem de utilă, care permite rezolvarea ticketelor mult mai rapid și înlătură orice suspiciune.
-- În cazul bătăilor organizate de sindicat și al războaielor pentru teritorii **Sentinel**, este obligatoriu ca toți membrii familiilor participante să dețină filmare. Dacă ulterior se constată că un jucător nu a avut filmare, acesta va fi sancționat.
+- În cazul bătăilor organizate de sindicat, al războaielor pentru teritorii **Sentinel** și al **Raid-urilor** pe teritorii, este obligatoriu ca toți membrii familiilor și ai grupărilor de rebeli participante să dețină filmare. Dacă ulterior se constată că un jucător nu a avut filmare, acesta va fi sancționat.
 
 :::danger SANCȚIUNE
 Ban temporar / Ban permanent
@@ -601,7 +601,7 @@ efectua streaming pe serverul Elitegamers.
 - Membrii mafiei pot jefui oameni pe insula Cayo Perico, indiferent de oră, doar în cazul în care aceștia nu au plătit taxa impusă sau au fost prinși jefuind.
 - Pe insula Cayo Perico **nu se aplică regulile Rob&Kill și Drop&Kill în intervalul orar destinat jafurilor**. Membrii mafiei sunt exceptați de la această regulă în cazul conflictelor cu alte ganguri/mafii/poliție.
 - Este permisă uciderea persoanelor (PK) doar în interiorul zonelor roșii și doar în cadrul unor situații roleplay bine definite care justifică uciderea altui jucător. În cazul anumitor contexte roleplay în care îți este amenințată viața, a urmăririlor cu poliția, a conflictelor armate între diferite grupuri, este permisă deschiderea focului și în zone limitrofe din Los Santos, altele decât zonele roșii, dacă acțiunea roleplay a început în zonă roșie, dacă există o aprobare OOC din partea unui SuperMod+ sau IC din partea Sindicatului (doar în cazul mafiilor).
-- Odată ce a fost inițiat un conflict armat într-o <span style="color: red;">zonă roșie</span>, în NML, în perimetrul unui airdrop (indiferent de culoare) sau într-o zonă de raid, iar unul dintre combatanți fuge din zona conflictului, acesta poate fi urmărit și răpit din orice zonă, dar poate fi ucis doar în afara safezone-urilor și a zonelor publice. Regula se aplică tuturor jucătorilor, indiferent dacă fac parte sau nu dintr-o familie.
+- Odată ce a fost inițiat un conflict armat într-o <span style="color: red;">zonă roșie</span>, în NML, în perimetrul unui airdrop (indiferent de culoare) sau într-o zonă de raid, iar unul dintre combatanți fuge din zona conflictului, membrii familiilor **Sentinel** îl pot urmări și răpi din orice zonă, dar îl pot ucide doar în afara safezone-urilor și a zonelor publice.
 
 :::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
@@ -815,6 +815,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 ### 8.1 DROP GALBEN
 - În perimetrul unui drop de culoare <span style="color: #FFD700;">**galbenă**</span> este <span style="color: red;">INTERZIS</span> să jefuiți alți jucători.
 - Este <span style="color: red;">INTERZIS</span> să forțați mutarea/deplasarea altor jucători. Cu excepția celor care au luat iteme din airdrop, ei vor putea fi jefuiți direct, pe loc.
+- Indiferent dacă acțiunea continuă în afara perimetrului drop-ului, conform punctului **3.1**, jucătorul poate fi jefuit <span style="color: red;">DOAR</span> de itemele provenite din drop.
 
 ### 8.2 DROP ROȘU
 - În perimetrul unui drop de culoare <span style="color: red;">**roșie**</span> este permisă jefuirea altor jucători, indiferent de zona în care a aterizat drop-ul.
@@ -829,6 +830,7 @@ Avertisment Verbal / Admin Jail / Warn / Ban temporar
 
 ### 8.5 POLIȚIE
 - Poliția are dreptul să confiște itemele ilegale ale altor jucători în perimetrul unui airdrop **în orice moment**, dar <span style="color: red;">DOAR</span> în cadrul airdrop-ului <span style="color: red;">**roșu**</span>.
+- Poliția <span style="color: red;">NU</span> are voie să urmărească jucătorii în afara perimetrului drop-ului cu scopul de a-i aresta sau de a le confisca itemele.
 
 :::danger SANCȚIUNE
 Avertisment Verbal / Admin Jail / Warn / Ban temporar
