@@ -284,6 +284,6 @@ CK
 - Cât timp rebelii țin un teritoriu, în zona lui de Raid:
   - rebelii pot fura direct de la oricine, cu **G - Fură**;
   - membrii Sentinel și civilii pot fura direct de la rebeli;
-  - pe membrii Sentinel și pe civili îi pot fura doar rebelii;
-  - se aplică **regulile de tragere de la Raid** (vezi 7.3).
+  - pe membrii Sentinel și pe civili îi pot fura doar rebelii.
+- Pe teritoriile deținute de rebeli se aplică **regulile de tragere de la Raid** (vezi 7.3), chiar dacă nu este un Raid activ.
 - Membrii Sentinel și rebelii care vin pe un teritoriu ținut de rebeli sunt **obligați** să poarte hainele grupării lor, ca să fie recunoscuți.
