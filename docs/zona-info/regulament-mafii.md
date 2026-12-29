@@ -242,6 +242,7 @@ Confiscarea sau vânzarea forțată a afacerii / Interdicție de a solicita o no
 ### 7.1 RAID-URI
 - Rebelii pot jefui **doar prin Raid-uri**, pe care le pornesc din **Tableta Rebelilor** (asemănătoare cu Tableta Sentinel), și pe **teritoriile pe care le țin** (vezi 7.6).
 - Rebelii prinși jefuind în afara unui Raid sau a teritoriilor lor primesc **CK** din prima.
+- Este <span style="color: red;">INTERZIS</span> ca persoanele care nu apar în **Tableta Rebelilor** să ajute rebelii în timpul unui Raid (luptă alături de ei, transport, informații, pază, ascunderea bunurilor furate etc.). Cei identificați primesc **CK** din prima.
 
 :::danger SANCȚIUNE
 CK
