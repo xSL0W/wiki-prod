@@ -48,6 +48,7 @@ import RuleBook from '../.vitepress/components/RuleBook.vue'
 - Este <span style="color: green;">PERMIS</span> să furați mașini de poliție/medici DOAR în cazuri extreme, ca o ultimă cale de scăpare
 - Este <span style="color: red;">INTERZIS</span> să scoateți un alt autovehicul cât timp sunteți într-o urmărire
 - Este <span style="color: red;">INTERZIS</span> să parcați voluntar vehiculul în timpul unei urmăriri sau al unui conflict armat, cu scopul de a evita jefuirea acestuia de către ceilalți jucători.
+- Este <span style="color: red;">INTERZIS</span> să intrați intenționat cu vehiculul în tufișuri pentru a căuta persoane ascunse.
 
 #### 2.2 ACȚIUNI PE AUTOSTRADĂ
 - Este <span style="color: red;">INTERZIS</span> să răpiți persoane de pe autostradă
